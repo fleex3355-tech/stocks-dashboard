@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "id": "2026-11-30",
+    "weekLabel": {
+      "en": "2026 W48 | Nov 24 – Nov 30",
+      "zh": "2026 W48｜11/24 – 11/30"
+    },
+    "reportDate": "2026-11-30",
+    "edition": "Vol. 46",
+    "title": {
+      "en": "US Market & AI Cycle Report",
+      "zh": "美股與 AI 投資週期週報"
+    },
+    "subtitle": {
+      "en": "US Market & AI Investment Cycle Weekly Intelligence",
+      "zh": "US Market & AI Investment Cycle Weekly Intelligence"
+    },
+    "generatedAt": "2026-11-30 21:00 HKT",
+    "headline": {
+      "en": "Light-Volume Thanksgiving Consolidation as Enterprise AI Software Renewals Beat",
+      "zh": "感恩節量縮盤整，企業 AI 軟體續約數據優於預期"
+    }
+  },
+  "hero": {
+    "marketRegime": {
+      "code": "Neutral",
+      "label": {
+        "en": "Neutral · Range-Bound Consolidation",
+        "zh": "中性均衡・區間整理期"
+      },
+      "stance": {
+        "en": "Stay patient for macro direction; prioritize names with improving fundamentals",
+        "zh": "耐心等待數據方向、優先篩選基本面改善標的"
+      },
+      "summary": {
+        "en": "Holiday-thinned trading kept indices range-bound as markets await December payrolls and inflation prints to set year-end direction, with sentiment at a healthy neutral.",
+        "zh": "假期成交量縮減使指數維持區間整理，市場正等待 12 月就業與通膨數據定調年底方向，風險情緒處於健康中性水準。"
+      }
+    },
+    "riskLight": {
+      "level": "green",
+      "emoji": "🟢",
+      "label": {
+        "en": "Green Light | Healthy Balance",
+        "zh": "安全綠燈｜健康均衡區"
+      },
+      "rationale": {
+        "en": "Valuations and positioning are not crowded, credit spreads sit near cycle lows, and volatility is contained — offering a balanced risk/reward backdrop.",
+        "zh": "估值與籌碼未出現過度擁擠，信用利差低檔穩定，波動率溫和，風險報酬結構健康。"
+      }
+    },
+    "bubbleThermometer": {
+      "score": 54,
+      "deltaWoW": -2,
+      "zoneLabel": {
+        "en": "Healthy Expansion (41–60)",
+        "zh": "健康擴張區 (41–60)"
+      },
+      "comment": {
+        "en": "The AI cycle remains in a constructive expansion phase with valuations broadly aligned with earnings growth and low bubble risk.",
+        "zh": "AI 產業處於良性擴張階段，估值與獲利成長大致匹配，泡沫風險仍低。"
+      },
+      "buckets": [
+        {
+          "id": "valuation-crowding",
+          "title": { "en": "1. Valuation & Market Crowding", "zh": "1. 估值與市場擁擠度" },
+          "score": 14,
+          "max": 25,
+          "deltaWoW": -1,
+          "status": { "en": "Neutral", "zh": "中性" },
+          "summary": {
+            "en": "Core AI basket forward P/E cooled to 30.2x after two weeks of healthy consolidation.",
+            "zh": "AI 核心籃子遠期本益比回落至 30.2x，籌碼經過兩週整理更為健康。"
+          }
+        },
+        {
+          "id": "capex-leverage",
+          "title": { "en": "2. AI CapEx & Leverage Heat", "zh": "2. AI 資本支出與槓桿熱度" },
+          "score": 14,
+          "max": 25,
+          "deltaWoW": 0,
+          "status": { "en": "Healthy", "zh": "健康" },
+          "summary": {
+            "en": "CapEx continues to be funded largely by hyperscaler operating cash flows, keeping leverage manageable.",
+            "zh": "資本支出主要由雲端巨頭自有營業現金流支應，槓桿壓力可控。"
+          }
+        },
+        {
+          "id": "demand-monetization",
+          "title": { "en": "3. End Demand vs. Monetization Gap", "zh": "3. 終端需求與變現落差" },
+          "score": 13,
+          "max": 25,
+          "deltaWoW": -1,
+          "status": { "en": "Improving", "zh": "改善" },
+          "summary": {
+            "en": "Leading SaaS prints showed stronger-than-expected AI add-on renewals, lifting monetization visibility.",
+            "zh": "多家 SaaS 龍頭財報顯示 AI 附加模組續約率超預期，變現能見度提升。"
+          }
+        },
+        {
+          "id": "funding-ipo",
+          "title": { "en": "4. Private Funding & IPO Froth", "zh": "4. 一級融資與 IPO 泡沫度" },
+          "score": 13,
+          "max": 25,
+          "deltaWoW": 0,
+          "status": { "en": "Moderate", "zh": "溫和" },
+          "summary": {
+            "en": "Primary investors remain selective, channeling capital toward teams with clear enterprise revenue.",
+            "zh": "一級融資維持理性篩選，資本集中於具明確企業營收之團隊。"
+          }
+        }
+      ]
+    },
+    "top3Numbers": [
+      {
+        "label": { "en": "US 10-Year Treasury Yield (US10Y)", "zh": "美國 10 年期公債殖利率 (US10Y)" },
+        "value": "4.36%",
+        "change": "-4 bps WoW",
+        "benchmark": { "en": "Watch Range: 4.20%–4.45%", "zh": "觀察區間：4.20%–4.45%" },
+        "trigger": { "en": "Awaiting next week's NFP print for directional break.", "zh": "等待下週非農就業指引方向。" },
+        "whyItMatters": { "en": "Sets valuation headroom for growth equities.", "zh": "決定成長股估值上行空間。" }
+      },
+      {
+        "label": { "en": "Core PCE Price Index (YoY)", "zh": "核心 PCE 物價指數 (YoY)" },
+        "value": "2.8%",
+        "change": { "en": "In Line", "zh": "符合市場預期" },
+        "benchmark": { "en": "Fed Target: 2.0%", "zh": "聯準會目標：2.0%" },
+        "trigger": { "en": "Contained inflation keeps a gradual easing path intact.", "zh": "通膨未見失控，維持緩步降息預期。" },
+        "whyItMatters": { "en": "Soothes bond-market fears of inflation re-acceleration.", "zh": "安撫債市對通膨再起的擔憂。" }
+      },
+      {
+        "label": { "en": "S&P 500 % Above 50-Day MA", "zh": "S&P 500 站上 50 日均線家數比例" },
+        "value": "54.2%",
+        "change": "+1.8% WoW",
+        "benchmark": { "en": "Healthy Threshold: > 60%", "zh": "健康門檻：> 60%" },
+        "trigger": { "en": "Watch early-December institutional flows after holiday-thin volume.", "zh": "假期量縮後觀察 12 月初資金回流方向。" },
+        "whyItMatters": { "en": "Confirms whether internal market structure is strengthening.", "zh": "檢驗市場結構是否轉強。" }
+      }
+    ],
+    "executiveTriad": {
+      "keyRisk": {
+        "title": { "en": "Dense December Macro Calendar Volatility", "zh": "12 月總經數據密集期波動" },
+        "detail": { "en": "Payrolls, CPI, and FOMC all land within two weeks, keeping directional conviction restrained.", "zh": "非農就業、CPI 與 FOMC 將在兩週內陸續揭曉，市場方向尚未完全明朗。" }
+      },
+      "keyTailwind": {
+        "title": { "en": "Enterprise AI Software Renewals & Monetization", "zh": "企業 AI 軟體續約與商業化加速" },
+        "detail": { "en": "Application-layer earnings confirm enterprises will pay for AI tools with clear ROI.", "zh": "應用層財報驗證企業客戶願意為明確 ROI 的 AI 工具付費。" }
+      },
+      "keyVariable": {
+        "title": { "en": "Friday's November Non-Farm Payrolls Report", "zh": "下週五 11 月非農就業報告" },
+        "detail": { "en": "Serves as the key swing factor for a December FOMC rate cut.", "zh": "將成為 12 月 FOMC 是否降息的關鍵判準。" }
+      }
+    }
+  },
+  "sections": [
+    {
+      "number": 1,
+      "id": "macro",
+      "category": "market",
+      "title": { "en": "Macro, Rates & Liquidity", "zh": "總體經濟與利率流動性" },
+      "subtitle": { "en": "Part 01 · Macro & Liquidity", "zh": "Macro & Liquidity" },
+      "statusTone": "neutral",
+      "statusLabel": { "en": "PCE In Line · Holiday Light Volume", "zh": "PCE 符合預期・假期量縮" },
+      "kpis": [
+        { "label": { "en": "US10Y Yield", "zh": "US10Y 殖利率" }, "value": "4.36%", "delta": "-4 bps", "tone": "neutral" },
+        { "label": { "en": "Core PCE (YoY)", "zh": "核心 PCE (YoY)" }, "value": "2.8%", "delta": { "en": "In Line", "zh": "符合預期" }, "tone": "neutral" },
+        { "label": { "en": "Fed Net Liquidity", "zh": "聯準會淨流動性" }, "value": "$6.09T", "delta": { "en": "Flat", "zh": "持平" }, "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "US Core PCE printed 2.8% YoY in line with consensus during a quiet Thanksgiving trading week.", "zh": "美國核心 PCE 年增 2.8% 符合預期，感恩節當週債市與股市交投清淡。" } },
+        { "tag": "Action", "text": { "en": "Stay patient and wait for early-December payrolls before tilting portfolio risk.", "zh": "保持耐心，等待 12 月初非農就業報告後再調整倉位傾斜。" } }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "credit",
+      "category": "market",
+      "title": { "en": "Credit Markets & Financial Conditions", "zh": "信用市場與金融條件" },
+      "subtitle": { "en": "Part 02 · Credit & Financial Conditions", "zh": "Credit & Financial Conditions" },
+      "statusTone": "positive",
+      "statusLabel": { "en": "Spreads Steady Near Lows", "zh": "利差低檔穩定" },
+      "kpis": [
+        { "label": { "en": "High-Yield OAS", "zh": "高收益債 OAS" }, "value": "295 bps", "delta": "-2 bps", "tone": "positive" },
+        { "label": { "en": "Investment-Grade OAS", "zh": "投資級債 OAS" }, "value": "85 bps", "delta": { "en": "Flat", "zh": "持平" }, "tone": "positive" },
+        { "label": { "en": "Chicago NFCI", "zh": "芝加哥 NFCI" }, "value": "-0.53", "delta": { "en": "Loose", "zh": "寬鬆" }, "tone": "positive" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Corporate credit stress stays minimal with no further tightening in bank lending standards.", "zh": "企業信用風險維持低檔，銀行放款標準未見進一步收緊。" } }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "breadth",
+      "category": "market",
+      "title": { "en": "Market Breadth & Investor Sentiment", "zh": "市場廣度與投資人情緒" },
+      "subtitle": { "en": "Part 03 · Breadth & Sentiment", "zh": "Breadth & Sentiment" },
+      "statusTone": "neutral",
+      "statusLabel": { "en": "Neutral Sentiment · Reset Positioning", "zh": "情緒中性・籌碼沉澱" },
+      "kpis": [
+        { "label": { "en": "S&P 500 > 50DMA", "zh": "S&P500 > 50DMA" }, "value": "54.2%", "delta": "+1.8%", "tone": "neutral" },
+        { "label": { "en": "AAII Bull-Bear Spread", "zh": "AAII 多空差值" }, "value": "+16.7%", "delta": "-2.1%", "tone": "neutral" },
+        { "label": { "en": "VIX Volatility Index", "zh": "VIX 波動率指數" }, "value": "14.6", "delta": "-0.5", "tone": "positive" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Sentiment cooled from prior exuberance back into neutral territory, creating a healthier base.", "zh": "市場情緒由先前的過度樂觀回落至中性區間，有利於後續行情蓄力。" } }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "ai-capex",
+      "category": "ai",
+      "title": { "en": "AI CapEx & Hyperscaler Roadmap", "zh": "AI 資本支出與雲端巨頭動向" },
+      "subtitle": { "en": "Part 04 · AI CapEx & Hyperscalers", "zh": "AI CapEx & Hyperscalers" },
+      "statusTone": "positive",
+      "statusLabel": { "en": "Steady CapEx Cadence", "zh": "資本支出節奏穩健" },
+      "kpis": [
+        { "label": { "en": "Top 4 2027E CapEx", "zh": "Top 4 2027E CapEx" }, "value": "$330B", "delta": "+14% YoY", "tone": "positive" },
+        { "label": { "en": "ASIC Share", "zh": "ASIC 佔比" }, "value": "22%", "delta": { "en": "Rising", "zh": "穩步提升" }, "tone": "positive" },
+        { "label": { "en": "Data-Center Vacancy", "zh": "資料中心空置率" }, "value": "2.4%", "delta": { "en": "Record Low", "zh": "歷史新低" }, "tone": "positive" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Vacancy across primary North American data-center hubs fell to a record-low 2.4% with >85% pre-leasing.", "zh": "北美主要資料中心樞紐空置率降至 2.4%，預租率逾 85%。" } }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "supply-chain",
+      "category": "ai",
+      "title": { "en": "AI Supply Chain & Compute Bottlenecks", "zh": "AI 供應鏈與算力瓶頸" },
+      "subtitle": { "en": "Part 05 · AI Supply Chain & Compute Bottlenecks", "zh": "AI Supply Chain & Compute Bottlenecks" },
+      "statusTone": "positive",
+      "statusLabel": { "en": "Yields Steadily Improving", "zh": "良率穩步爬坡" },
+      "kpis": [
+        { "label": { "en": "Advanced Packaging", "zh": "先進封裝產能" }, "value": { "en": "On Track", "zh": "如期擴充" }, "delta": { "en": "Steady", "zh": "穩定" }, "tone": "positive" },
+        { "label": { "en": "Liquid Cooling Chain", "zh": "液冷供應鏈" }, "value": { "en": "Full Load", "zh": "滿載" }, "delta": { "en": "Tight Lead Times", "zh": "交期偏緊" }, "tone": "positive" },
+        { "label": { "en": "Grid Queue", "zh": "電網排隊" }, "value": { "en": "41 Months", "zh": "41 個月" }, "delta": { "en": "Persistent", "zh": "瓶頸持續" }, "tone": "caution" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Thermal qualification for next-gen server racks progressed smoothly, clarifying Q1 shipment visibility.", "zh": "次世代伺服器機櫃熱管理測試順利推進，Q1 出貨能見度明朗。" } }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "real-demand",
+      "category": "ai",
+      "title": { "en": "Real AI Demand & Enterprise Adoption", "zh": "AI 真實需求與企業導入" },
+      "subtitle": { "en": "Part 06 · Real Demand & Enterprise Adoption", "zh": "Real Demand & Enterprise Adoption" },
+      "statusTone": "positive",
+      "statusLabel": { "en": "Renewals Beating Consensus", "zh": "續約率優於預期" },
+      "kpis": [
+        { "label": { "en": "Fortune 500 Production", "zh": "Fortune 500 上線率" }, "value": "42%", "delta": { "en": "Growing", "zh": "持續成長" }, "tone": "positive" },
+        { "label": { "en": "Software Renewals", "zh": "軟體續約率" }, "value": { "en": "Beat", "zh": "優於預期" }, "delta": { "en": "Positive", "zh": "正向" }, "tone": "positive" },
+        { "label": { "en": "Enterprise IT Budget", "zh": "企業 IT 預算" }, "value": "+4.6%", "delta": { "en": "Steady", "zh": "穩健" }, "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Several enterprise software prints this week showed faster-than-expected AI module renewal upgrades.", "zh": "本週數家企業軟體商財報顯示 AI 模組續約升級速度超越市場共識。" } }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "unit-economics",
+      "category": "ai",
+      "title": { "en": "AI Unit Economics & Monetization", "zh": "AI 單位經濟與商業化進度" },
+      "subtitle": { "en": "Part 07 · Unit Economics & Monetization", "zh": "Unit Economics & Monetization" },
+      "statusTone": "neutral",
+      "statusLabel": { "en": "Margin Profile Improving", "zh": "毛利結構逐步改善" },
+      "kpis": [
+        { "label": { "en": "Inference Cost", "zh": "推論成本" }, "value": "-68% YoY", "delta": { "en": "Falling", "zh": "持續下行" }, "tone": "positive" },
+        { "label": { "en": "App Gross Margin", "zh": "應用毛利率" }, "value": "59%", "delta": { "en": "Improving", "zh": "改善" }, "tone": "positive" },
+        { "label": { "en": "Cloud Payback", "zh": "雲端回收期" }, "value": { "en": "4.5 Yrs", "zh": "4.5 年" }, "delta": { "en": "Flat", "zh": "持平" }, "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Inference", "text": { "en": "Faster inference silicon has pushed unit deployment costs past the economic sweet spot for most enterprise workflows.", "zh": "隨著推論硬體迭代，企業導入 AI 工作流的單位成本已跨過多數場景的經濟甜蜜點。" } }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "funding-ipo",
+      "category": "ai",
+      "title": { "en": "AI Private Funding, M&A & IPO Pulse", "zh": "AI 一級融資、併購與 IPO 溫度" },
+      "subtitle": { "en": "Part 08 · Funding, M&A & IPO Pulse", "zh": "Funding, M&A & IPO Pulse" },
+      "statusTone": "neutral",
+      "statusLabel": { "en": "Measured & Disciplined Pace", "zh": "節奏溫和理性" },
+      "kpis": [
+        { "label": { "en": "Q4 AI VC Funding", "zh": "Q4 AI 創投融資" }, "value": "$30.1B", "delta": { "en": "Steady", "zh": "穩健" }, "tone": "neutral" },
+        { "label": { "en": "Startup Multiple", "zh": "新創估值倍數" }, "value": "44x ARR", "delta": { "en": "Neutral", "zh": "中性" }, "tone": "neutral" },
+        { "label": { "en": "IPO Window", "zh": "IPO 窗口" }, "value": { "en": "Building", "zh": "蓄勢中" }, "delta": "2027 H1", "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Primary deal announcements were light over Thanksgiving, with investors favoring cash-flow-visible application startups.", "zh": "感恩節當週一級市場公告案量偏少，投資人聚焦具備清晰現金流之應用新創。" } }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "flows-rotation",
+      "category": "flow",
+      "title": { "en": "Fund Flows & Sector Rotation", "zh": "資金流向與類股輪動" },
+      "subtitle": { "en": "Part 09 · Flows & Sector Rotation", "zh": "Flows & Sector Rotation" },
+      "statusTone": "neutral",
+      "statusLabel": { "en": "Light-Volume Rotation", "zh": "量縮輪動" },
+      "kpis": [
+        { "label": { "en": "US Equity ETF Flows", "zh": "美股 ETF 淨流入" }, "value": "+$9.8B", "delta": { "en": "Holiday Light", "zh": "假期縮量" }, "tone": "positive" },
+        { "label": { "en": "Leading Sectors", "zh": "領漲板塊" }, "value": { "en": "Software / Fins", "zh": "軟體 / 金融" }, "delta": "+1.2% / +0.9%", "tone": "positive" },
+        { "label": { "en": "Lagging Sectors", "zh": "落後板塊" }, "value": { "en": "Semis", "zh": "半導體" }, "delta": "-0.6%", "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Short-term profit-taking in semiconductors rotated into lagging enterprise software and financials.", "zh": "資金短線由半導體獲利了結轉向估值落後的企業軟體與金融股。" } }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "earnings",
+      "category": "flow",
+      "title": { "en": "Earnings Season & EPS Revisions", "zh": "財報季與獲利修正追蹤" },
+      "subtitle": { "en": "Part 10 · Earnings & EPS Revisions", "zh": "Earnings & EPS Revisions" },
+      "statusTone": "positive",
+      "statusLabel": { "en": "Solid Earnings Wrap-Up", "zh": "財報季收尾表現穩健" },
+      "kpis": [
+        { "label": { "en": "S&P 500 2027E EPS", "zh": "S&P500 2027E EPS" }, "value": "+12.5%", "delta": { "en": "Flat", "zh": "持平" }, "tone": "positive" },
+        { "label": { "en": "Beat Rate", "zh": "優於預期家數比" }, "value": "76%", "delta": { "en": "Above Avg", "zh": "高於均值" }, "tone": "positive" },
+        { "label": { "en": "S&P 500 Forward P/E", "zh": "S&P500 遠期 PE" }, "value": "21.3x", "delta": { "en": "Neutral-Warm", "zh": "中性偏高" }, "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "Q3 earnings season wrapped up cleanly with aggregate EPS growth and margins topping start-of-quarter estimates.", "zh": "第三季財報季順利落幕，整體獲利成長與利潤率表現均優於季初預期。" } }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "policy",
+      "category": "flow",
+      "title": { "en": "Policy, Regulation & Geopolitics", "zh": "政策、監管與地緣風險" },
+      "subtitle": { "en": "Part 11 · Policy, Regulation & Geopolitics", "zh": "Policy, Regulation & Geopolitics" },
+      "statusTone": "neutral",
+      "statusLabel": { "en": "Quiet Policy Tape", "zh": "消息面平靜" },
+      "kpis": [
+        { "label": { "en": "Export Controls", "zh": "出口審查" }, "value": { "en": "Unchanged", "zh": "無新變動" }, "delta": { "en": "Neutral", "zh": "中性" }, "tone": "neutral" },
+        { "label": { "en": "Energy Policy", "zh": "能源政策" }, "value": { "en": "Constructive", "zh": "正面預期" }, "delta": { "en": "Lean Positive", "zh": "中性偏多" }, "tone": "positive" },
+        { "label": { "en": "Tariff Risk", "zh": "關稅風險" }, "value": { "en": "Wait & See", "zh": "觀望" }, "delta": { "en": "Pending", "zh": "待定" }, "tone": "neutral" }
+      ],
+      "items": [
+        { "tag": "Fact", "text": { "en": "No major policy surprises hit the tape this week, keeping focus on fundamentals and macro releases.", "zh": "本週政策面無重大突發訊息，市場回歸基本面與總經數據。" } }
+      ]
+    }
+  ],
+  "top5Events": {
+    "number": 12,
+    "id": "top-5-events",
+    "title": { "en": "Top 5 Market-Moving Events", "zh": "本週 Top 5 關鍵事件解讀" },
+    "subtitle": { "en": "Part 12 · Key Weekly Catalysts & Implications", "zh": "Top 5 Market-Moving Events" },
+    "events": [
+      { "rank": 1, "date": "11/27", "title": { "en": "US Oct Core PCE Prints 2.8% YoY in Line", "zh": "美國 10 月核心 PCE 年增 2.8% 符合預期" }, "impact": { "en": "Calms Bond Markets", "zh": "穩定債市信心" }, "tag": "Fact", "summary": { "en": "No upside inflation surprise helped ease rate-market nerves.", "zh": "通膨數據未出現意外上衝，緩解市場緊張情緒。" }, "implication": { "en": "Keeps December rate-cut odds supported.", "zh": "支撐 12 月降息預期。" } },
+      { "rank": 2, "date": "11/26", "title": { "en": "Enterprise SaaS Leaders Raise AI Agent Subscription Guidance", "zh": "企業軟體龍頭財報上修 AI Agent 訂閱指引" }, "impact": { "en": "Lifts Software Sector", "zh": "提振軟體板塊" }, "tag": "Fact", "summary": { "en": "Customer willingness to pay stepped up notably vs. the prior two quarters.", "zh": "客戶付費意願明顯高於前兩季。" }, "implication": { "en": "Opens a valuation re-rating window for quality software.", "zh": "軟體股迎來估值修復契機。" } },
+      { "rank": 3, "date": "11/25", "title": { "en": "North American Data-Center Vacancy Hits Record-Low 2.4%", "zh": "北美資料中心空置率降至 2.4% 新低" }, "impact": { "en": "Supports Power & REITs", "zh": "支撐電力與 REITs" }, "tag": "Fact", "summary": { "en": "Compute infrastructure remains structurally undersupplied.", "zh": "算力基礎設施供不應求態勢未變。" }, "implication": { "en": "Reinforces rent and long-term power pricing power.", "zh": "租金與電力長約定價權持續強化。" } },
+      { "rank": 4, "date": "11/25", "title": { "en": "FOMC Minutes Reiterate 'Gradual' Rate-Cut Path", "zh": "聯準會會議紀要重申「漸進式」降息立場" }, "impact": { "en": "Neutral-Constructive", "zh": "中性偏穩" }, "tag": "Inference", "summary": { "en": "Officials debated the neutral rate but stayed aligned on data dependence.", "zh": "官員對中性利率水準仍有討論，但共識指向數據依賴。" }, "implication": { "en": "Reduces tail risk of an abrupt policy pivot.", "zh": "降低政策突襲風險。" } },
+      { "rank": 5, "date": "11/24", "title": { "en": "Black Friday Online Sales Rise 9.4% YoY; AI Shopping Penetration Hits High", "zh": "黑五線上消費額年增 9.4%，AI 導購滲透率創新高" }, "impact": { "en": "Bullish E-Commerce & Ad Giants", "zh": "利多電商與廣告巨頭" }, "tag": "Fact", "summary": { "en": "US retail consumer spending remains resilient.", "zh": "零售端消費動能依然強韌。" }, "implication": { "en": "Bolsters the domestic soft-landing narrative.", "zh": "強化美國內需軟著陸論點。" } }
+    ]
+  },
+  "nextWeekScenarios": {
+    "number": 13,
+    "id": "scenarios",
+    "title": { "en": "Next-Week 3-Scenario Matrix", "zh": "下週三大機率情境推演" },
+    "subtitle": { "en": "Part 13 · Probability-Weighted Paths (Dec 01 – Dec 07)", "zh": "Next-Week Scenario Matrix (12/01 – 12/07)" },
+    "scenarios": [
+      { "name": { "en": "Base Case", "zh": "基準情境" }, "label": { "en": "Gradual Payroll Cooling · Uptrend Resumes", "zh": "非農溫和降溫・市場重啟上行" }, "probability": 50, "tone": "amber", "trigger": { "en": "NFP lands in the 150K–190K sweet spot.", "zh": "新增就業落在 15–19 萬人。" }, "marketImpact": { "en": "S&P 500 grinds higher.", "zh": "S&P 500 緩步墊高。" }, "aiImpact": { "en": "Hardware and software rotate higher together.", "zh": "硬體與軟體輪動走強。" }, "action": { "en": "Scale core equity exposure higher.", "zh": "分批提高核心倉位。" } },
+      { "name": { "en": "Bull Case", "zh": "樂觀情境" }, "label": { "en": "Soft Landing + Yield Drop · Growth Leads", "zh": "就業軟著陸＋殖利率回落・成長股領漲" }, "probability": 30, "tone": "emerald", "trigger": { "en": "Wage growth eases and US10Y dips below 4.25%.", "zh": "薪資放緩且 US10Y 跌破 4.25%。" }, "marketImpact": { "en": "Tech and small caps rally in tandem.", "zh": "科技與小型股同步走強。" }, "aiImpact": { "en": "AI power and optical networking lead gains.", "zh": "AI 電力與光通訊領漲。" }, "action": { "en": "Ride growth leaders with the trend.", "zh": "順勢持有成長股。" } },
+      { "name": { "en": "Bear Case", "zh": "風險情境" }, "label": { "en": "Overheated Payrolls · Rate-Cut Odds Fade", "zh": "非農過熱・降息預期降溫" }, "probability": 20, "tone": "rose", "trigger": { "en": "NFP surges above 250K.", "zh": "新增就業突破 25 萬人。" }, "marketImpact": { "en": "Higher Treasury yields pressure indices.", "zh": "美債殖利率反彈壓抑指數。" }, "aiImpact": { "en": "High-multiple themes pull back short term.", "zh": "高估值題材短線回檔。" }, "action": { "en": "Hold cash for pullback entries.", "zh": "保留現金等待拉回。" } }
+    ]
+  },
+  "top8Watchlist": {
+    "number": 14,
+    "id": "watchlist",
+    "title": { "en": "Top 8 Watchlist & Tactical Playbook", "zh": "Top 8 核心觀察名單與操作框架" },
+    "subtitle": { "en": "Part 14 · Core Tickers, Key Levels & Action Discipline", "zh": "Top 8 Watchlist & Tactical Playbook" },
+    "tickers": [
+      { "symbol": "NVDA", "name": { "en": "NVIDIA", "zh": "NVIDIA" }, "sector": { "en": "AI Compute Core", "zh": "AI 算力核心" }, "role": { "en": "Core Anchor", "zh": "核心壓艙石" }, "priceRef": "$141.50", "keyLevel": { "en": "Sup $134 / Res $149", "zh": "支撐 $134 / 壓力 $149" }, "catalyst": { "en": "Rack shipment cadence", "zh": "機櫃出貨節奏" }, "thesisTag": "Fact", "thesis": { "en": "Long-term AI compute leadership remains intact.", "zh": "長期算力龍頭地位穩固。" }, "action": { "en": "Accumulate on pullbacks.", "zh": "逢回承接。" } },
+      { "symbol": "MSFT", "name": { "en": "Microsoft", "zh": "Microsoft" }, "sector": { "en": "Cloud & Enterprise AI", "zh": "雲端與企業 AI" }, "role": { "en": "Defensive Growth Core", "zh": "防禦型成長核心" }, "priceRef": "$439.20", "keyLevel": { "en": "Sup $425 / Res $455", "zh": "支撐 $425 / 壓力 $455" }, "catalyst": { "en": "Enterprise AI renewal growth", "zh": "企業 AI 續約成長" }, "thesisTag": "Inference", "thesis": { "en": "Leading enterprise AI penetration.", "zh": "企業端滲透率領先。" }, "action": { "en": "Core allocation.", "zh": "核心配置。" } },
+      { "symbol": "TSM", "name": { "en": "TSMC ADR", "zh": "台積電 ADR" }, "sector": { "en": "Leading-Edge Foundry / Packaging", "zh": "先進製程 / 封裝" }, "role": { "en": "Compute Tollbooth", "zh": "算力收費站" }, "priceRef": "$197.40", "keyLevel": { "en": "Sup $188 / Res $208", "zh": "支撐 $188 / 壓力 $208" }, "catalyst": { "en": "Advanced packaging ramp", "zh": "先進封裝產能爬坡" }, "thesisTag": "Fact", "thesis": { "en": "Industry-wide AI silicon tollbooth.", "zh": "全產業算力基礎設施收費站。" }, "action": { "en": "Long-term hold.", "zh": "長線持有。" } },
+      { "symbol": "CRM", "name": { "en": "Salesforce", "zh": "Salesforce" }, "sector": { "en": "Enterprise AI Software", "zh": "企業 AI 軟體" }, "role": { "en": "Application Catalyst", "zh": "應用層催化" }, "priceRef": "$336.80", "keyLevel": { "en": "Sup $315 / Res $355", "zh": "支撐 $315 / 壓力 $355" }, "catalyst": { "en": "Agentforce monetization metrics", "zh": "Agentforce 商業化數據" }, "thesisTag": "Inference", "thesis": { "en": "Bellwether for enterprise agent adoption.", "zh": "企業級 Agent 導入指標。" }, "action": { "en": "Stage entries around earnings.", "zh": "財報前後分批觀察。" } },
+      { "symbol": "AVGO", "name": { "en": "Broadcom", "zh": "Broadcom" }, "sector": { "en": "Custom ASIC / Networking", "zh": "客製 ASIC / 網通" }, "role": { "en": "Dual-Engine Growth", "zh": "雙引擎成長股" }, "priceRef": "$192.10", "keyLevel": { "en": "Sup $180 / Res $205", "zh": "支撐 $180 / 壓力 $205" }, "catalyst": { "en": "Mid-December earnings guide", "zh": "12 月中財報指引" }, "thesisTag": "Inference", "thesis": { "en": "Dual beneficiary of custom ASICs and high-speed networking.", "zh": "ASIC 與高速網通雙重受惠。" }, "action": { "en": "Build starter position on dips.", "zh": "逢回建立基本部位。" } },
+      { "symbol": "VRT", "name": { "en": "Vertiv Holdings", "zh": "Vertiv Holdings" }, "sector": { "en": "Liquid Cooling & Power Mgmt", "zh": "液冷與電力管理" }, "role": { "en": "Bottleneck Winner", "zh": "瓶頸受惠股" }, "priceRef": "$124.20", "keyLevel": { "en": "Sup $115 / Res $134", "zh": "支撐 $115 / 壓力 $134" }, "catalyst": { "en": "Data-center liquid-cooling orders", "zh": "資料中心液冷訂單" }, "thesisTag": "Fact", "thesis": { "en": "Direct winner from thermal and power bottlenecks.", "zh": "散熱與電力瓶頸直接受惠者。" }, "action": { "en": "Swing hold.", "zh": "波段持有。" } },
+      { "symbol": "CEG", "name": { "en": "Constellation Energy", "zh": "Constellation Energy" }, "sector": { "en": "Nuclear / Clean Baseload", "zh": "核電 / 乾淨電力" }, "role": { "en": "Power Infra Leader", "zh": "能源基建代表" }, "priceRef": "$238.50", "keyLevel": { "en": "Sup $225 / Res $255", "zh": "支撐 $225 / 壓力 $255" }, "catalyst": { "en": "Long-term nuclear PPA progress", "zh": "核電 PPA 長約進展" }, "thesisTag": "Inference", "thesis": { "en": "Top baseload power supplier for hyperscale data centers.", "zh": "資料中心基載電力首選。" }, "action": { "en": "Accumulate on dips.", "zh": "逢低佈局。" } },
+      { "symbol": "META", "name": { "en": "Meta Platforms", "zh": "Meta Platforms" }, "sector": { "en": "AI Ads & Open Models", "zh": "AI 廣告與開源模型" }, "role": { "en": "Cash-Flow Engine", "zh": "現金流印鈔機" }, "priceRef": "$584.00", "keyLevel": { "en": "Sup $560 / Res $610", "zh": "支撐 $560 / 壓力 $610" }, "catalyst": { "en": "AI ranking driving ad conversion", "zh": "AI 推薦引擎帶動廣告轉換率" }, "thesisTag": "Fact", "thesis": { "en": "Already monetizing AI CapEx directly via ad ROI.", "zh": "已率先透過廣告 ROI 兌現 AI 投資回報。" }, "action": { "en": "Core hold.", "zh": "核心持有。" } }
+    ]
+  }
+}

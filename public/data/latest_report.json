@@ -1,0 +1,1568 @@
+{
+  "meta": {
+    "id": "2026-12-17",
+    "weekLabel": {
+      "en": "2026 W51 | Dec 11 – Dec 17",
+      "zh": "2026 W51｜12/11 – 12/17"
+    },
+    "reportDate": "2026-12-17",
+    "edition": "Vol. 49",
+    "title": {
+      "en": "US Market & AI Cycle Report",
+      "zh": "美股與 AI 投資週期週報"
+    },
+    "subtitle": {
+      "en": "US Market & AI Investment Cycle Weekly Intelligence",
+      "zh": "US Market & AI Investment Cycle Weekly Intelligence"
+    },
+    "generatedAt": "2026-12-17 18:26 HKT",
+    "headline": {
+      "en": "Hawkish Fed Hike, HY OAS at 391 bps & Neocloud Financing Stress Push Equities Into Risk Off",
+      "zh": "聯準會鷹派升息、高收益利差衝上 391 bps 與算力雲融資受阻，美股轉入 Risk Off 警戒"
+    }
+  },
+  "hero": {
+    "marketRegime": {
+      "code": "Risk Off",
+      "label": {
+        "en": "Risk Off · Rate & Credit Tightening Drawdown",
+        "zh": "避險防禦・利率與信用緊縮回撤期"
+      },
+      "stance": {
+        "en": "De-risk high-beta and levered AI proxies, hold cash/T-bill buffer, and favor self-funded silicon & cash-flow leaders",
+        "zh": "降低高 Beta 與高槓桿 AI 融資鏈曝險、拉高短債現金緩衝，僅保留具自籌現金流與實質訂單之龍頭"
+      },
+      "summary": {
+        "en": "SPY (-3.95% WoW, -10.65% off 52W high), QQQ (-2.26%), IWM (-5.10%), and SMH (-35.37% off 52W high) all trade below their 20D/50D/200D moving averages after the Fed's unanimous Dec 9 hike to 4.00%–4.25% and HY OAS widening +40 bps in two weeks to 391 bps.",
+        "zh": "聯準會於 12/09 全票升息至 4.00%–4.25% 且高收益債利差兩週急擴 40 bps 至 391 bps 後，SPY（週跌 3.95%、距 52 週高回撤 10.65%）、QQQ、IWM 與 SMH 全面跌破 20/50/200 日線，市場明確處於 Risk Off 格局。"
+      }
+    },
+    "riskLight": {
+      "level": "orange",
+      "emoji": "🟠",
+      "label": {
+        "en": "Orange Alert | Multi-Signal De-Risking Zone",
+        "zh": "警戒橘燈｜多項訊號共振警戒區"
+      },
+      "rationale": {
+        "en": "Multiple risk tripwires are resonating simultaneously: US10Y at 4.84% (FRED 12/15), 10Y real yield at 2.77%, HY OAS at 391 bps (+40 bps in 2W), SPY/QQQ/IWM/SMH all below 200D MA, and acute AI neocloud financing friction (Nscale pause, OpenAI funding slowdown). Still short of Red crisis because VIX (21.88) remains below 25/30, IG/BBB spreads are orderly (+8 bps 2W), and real macro growth (ISM >55, UNRATE 4.0%) is firm — active exposure discipline is warranted.",
+        "zh": "多項風險訊號已產生共振：US10Y 達 4.84%（FRED 12/15）、10Y 實質利率 2.77%、HY OAS 突破 391 bps（兩週急擴 40 bps）、主要指數全面失守 200 日線，疊加 Nscale 暫停建廠與 OpenAI 募資降速。尚未升級紅燈係因 VIX（21.88）未破 25/30、IG/BBB 利差僅溫和走闊 8 bps、實體經濟仍強（ISM >55、失業率 4.0%），但已具備主動控倉與降低高槓桿曝險之明確訊號。"
+      }
+    },
+    "bubbleThermometer": {
+      "score": 76,
+      "deltaWoW": 8,
+      "zoneLabel": {
+        "en": "Late-Stage Deflation & Financing Stress (76–100)",
+        "zh": "末段退潮與融資承壓區 (76–100)"
+      },
+      "comment": {
+        "en": "Hardware multiples have partially deflated (SMH -35.4% off 52W high), but the CapEx-to-FCF deficit (Oracle Q2 FCF -$24.4B), neocloud credit strain, and a tightening Fed push the composite into the 76+ stress zone.",
+        "zh": "硬體估值雖已大幅修正（SMH 距 52 週高回撤 35.4%），但資本支出與自由現金流缺口擴大（Oracle 單季 FCF -244 億美元）、算力雲信用壓力與聯準會升息共振，推升溫度計進入 76 分高風險承壓區。"
+      },
+      "buckets": [
+        {
+          "id": "valuation-structure",
+          "title": {
+            "en": "1. Valuation & Market Structure",
+            "zh": "1. 估值與市場結構"
+          },
+          "score": 16,
+          "max": 25,
+          "deltaWoW": -1,
+          "status": {
+            "en": "Deflating / Fragile",
+            "zh": "退潮但結構脆弱"
+          },
+          "summary": {
+            "en": "SMH (-35.4% off 52W high) and QQQ (-15.9%) have bled excess momentum, but S&P 500 Shiller CAPE remains historically rich, Anthropic sits near $1.5T–$1.64T, and all major indices trade below 200D MAs.",
+            "zh": "SMH（距高點 -35.4%）與 QQQ（-15.9%）已釋放部分估值泡沫，但標普席勒 CAPE 仍處歷史高檔、Anthropic 市值達 1.5–1.64 兆美元，且主要指數全面落於 200 日線下方。"
+          }
+        },
+        {
+          "id": "capex-monetization",
+          "title": {
+            "en": "2. AI CapEx & Real Monetization",
+            "zh": "2. AI 資本支出與真實變現"
+          },
+          "score": 20,
+          "max": 25,
+          "deltaWoW": 3,
+          "status": {
+            "en": "Severe Cash Burn",
+            "zh": "現金流嚴重承壓"
+          },
+          "summary": {
+            "en": "Big-4 Q3 2026 CapEx hit ~$202B (driving AMZN/GOOGL/META FCF negative), Oracle Q2 FY27 CapEx spiked to $30.8B (FCF -$24.4B), and OpenAI's ~$45B burn coincides with reported Q4 revenue misses.",
+            "zh": "四大雲端 Q3 CapEx 達 2,020 億美元拖累多家巨頭 FCF 轉負；Oracle 單季 CapEx 飆至 308 億美元（FCF -244 億美元），OpenAI 傳年燒 450 億美元且 Q4 營收低於內部目標。"
+          }
+        },
+        {
+          "id": "credit-financing",
+          "title": {
+            "en": "3. Credit & Financing Vulnerability",
+            "zh": "3. 信用與融資脆弱性"
+          },
+          "score": 21,
+          "max": 25,
+          "deltaWoW": 4,
+          "status": {
+            "en": "Critical Strain",
+            "zh": "顯著緊繃"
+          },
+          "summary": {
+            "en": "HY OAS jumped +40 bps in 2W to 391 bps (FRED 12/15); Nscale paused its West Virginia campus on unclosed project debt; CoreWeave carries ~$47.5B debt (~15% unsecured yields); OpenAI cut valuation target to $1.25T.",
+            "zh": "HY OAS 兩週急擴 40 bps 至 391 bps（FRED 12/15）；Nscale 因專案融資未到位暫停西維吉尼亞建廠；CoreWeave 負債近 475 億美元（無擔保債殖利率約 15%）；OpenAI 下修募資估值至 1.25 兆美元。"
+          }
+        },
+        {
+          "id": "external-policy",
+          "title": {
+            "en": "4. External & Policy Risks",
+            "zh": "4. 外部與政策風險"
+          },
+          "score": 19,
+          "max": 25,
+          "deltaWoW": 2,
+          "status": {
+            "en": "Acute Headwind",
+            "zh": "高度逆風"
+          },
+          "summary": {
+            "en": "Fed hiked 25 bps on Dec 9 with a 4.60% 2027 median dot and 'no Fed put' message; US10Y sits at 4.84%, real yield at 2.77%, DXY hit a 21-month high (106.65), plus US remote-access chip curbs.",
+            "zh": "聯準會 12/09 升息 1 碼且 2027 點陣圖上調至 4.60% 並淡化 Fed Put；US10Y 達 4.84%、實質利率 2.77%、美元指數創 21 個月新高（106.65），疊加美國晶片遠端存取出口管制。"
+          }
+        }
+      ]
+    },
+    "top3Numbers": [
+      {
+        "label": {
+          "en": "US 10-Year Treasury Yield (FRED DGS10)",
+          "zh": "美國 10 年期公債殖利率 (FRED DGS10)"
+        },
+        "value": "4.84%",
+        "change": "-17 bps 1W (12/15)",
+        "benchmark": {
+          "en": "Danger Zone: > 4.70%–5.00%",
+          "zh": "警戒區間：> 4.70%–5.00%"
+        },
+        "trigger": {
+          "en": "Spot yields already probed ~4.90% on Dec 16; a break above 5.00% on hot Dec 23 PCE would force another leg of equity multiple compression.",
+          "zh": "12/16 現貨殖利率一度測試 4.90%；若 12/23 PCE 偏熱推動美債突破 5.00%，將觸發股市新一輪估值下修。"
+        },
+        "whyItMatters": {
+          "en": "With 10Y real yield at 2.77%, rates are the primary valuation ceiling for long-duration tech and levered AI data centers.",
+          "zh": "在 10Y 實質利率高達 2.77% 下，長端殖利率是壓制科技估值與算力基建融資成本的核心變數。"
+        }
+      },
+      {
+        "label": {
+          "en": "US High-Yield Credit OAS (FRED BAMLH0A0HYM2)",
+          "zh": "美國高收益債利差 OAS (FRED BAMLH0A0HYM2)"
+        },
+        "value": "391 bps",
+        "change": "+31 bps 1W / +40 bps 2W",
+        "benchmark": {
+          "en": "Breached 350 bps · Next Line: 425 bps",
+          "zh": "已破 350 bps 警線・下道關卡 425 bps"
+        },
+        "trigger": {
+          "en": "Further widening above 425–450 bps accompanied by BBB OAS >145 bps would shift the Risk Light from Orange to Red systemic de-risking.",
+          "zh": "若利差續擴突破 425–450 bps 且 BBB OAS 同步升破 145 bps，風險燈號將由橘燈升級為紅燈系統性撤退。"
+        },
+        "whyItMatters": {
+          "en": "Directly gauges whether neocloud debt stress (Nscale, CoreWeave) is spilling into broader corporate refinancing markets.",
+          "zh": "直接檢驗算力雲債務壓力（Nscale、CoreWeave）是否外溢至廣泛企業債再融資市場。"
+        }
+      },
+      {
+        "label": {
+          "en": "US Core PCE Inflation (Next Print: Dec 23 BEA)",
+          "zh": "美國核心 PCE 通膨 (下週三 12/23 BEA 公布)"
+        },
+        "value": "3.26% YoY",
+        "change": "+0.29% MoM (Oct, FRED)",
+        "benchmark": {
+          "en": "Fed Target: 2.0% · Watch <= 0.2% MoM",
+          "zh": "聯準會目標 2.0%・觀察月增 <= 0.2%"
+        },
+        "trigger": {
+          "en": "Following Nov Core CPI at 2.93% YoY (+0.24% MoM), a hot Core PCE print above 0.30% MoM validates the Fed's 4.60% 2027 hiking dot plot.",
+          "zh": "繼 11 月核心 CPI 年增 2.93%（月增 0.24%）後，若 12/23 核心 PCE 月增逾 0.30%，將強化聯準會 2027 年續升息路徑。"
+        },
+        "whyItMatters": {
+          "en": "The single most important macro catalyst left in 2026 to either relieve or intensify the Fed-tightening shock.",
+          "zh": "2026 年底前最後一項關鍵總經催化，直接決定市場能否緩解鷹派升息衝擊。"
+        }
+      }
+    ],
+    "executiveTriad": {
+      "keyRisk": {
+        "title": {
+          "en": "Fed Tightening × HY Credit Widening × AI Neocloud Debt Strain",
+          "zh": "聯準會續升息預期 × 高收益利差急擴 × 算力雲融資卡關"
+        },
+        "detail": {
+          "en": "With the Fed hiking to 4.00%–4.25% (no Fed put), US10Y at 4.84%, and HY OAS surging +40 bps in two weeks to 391 bps, debt-reliant AI buildouts (Nscale pause, OpenAI $1.25T funding cut) face rising refinancing risk.",
+          "zh": "聯準會升息至 4.00%–4.25% 並淡化 Fed Put，疊加 US10Y 站上 4.84% 與 HY OAS 兩週急擴 40 bps 至 391 bps，高度仰賴舉債的 AI 算力擴張（Nscale 停工、OpenAI 募資下修）正面臨再融資考驗。"
+        }
+      },
+      "keyTailwind": {
+        "title": {
+          "en": "Verified Core Silicon & Cloud Demand (AVGO $125B AI Guide, ORCL OCI +146%)",
+          "zh": "一線晶片與雲端實質訂單強勁（AVGO 上修 AI 指引至 $125B、OCI 年增 146%）"
+        },
+        "detail": {
+          "en": "Broadcom lifted FY27 AI chip revenue guidance to $125B and Oracle OCI IaaS surged 146% YoY to $10.0B, allowing SOX (+1.54% WoW) and SOXX (+0.95%) to stabilize even as SPY fell -3.95%.",
+          "zh": "博通將 2027 財年 AI 晶片營收展望上修至 1,250 億美元、Oracle 雲端基礎設施年增 146% 至 100 億美元，支撐費半指數（週漲 1.54%）與 SOXX（+0.95%）在大盤重挫下逆勢止穩。"
+        }
+      },
+      "keyVariable": {
+        "title": {
+          "en": "Dec 18 Quad Witching, Micron (MU) Earnings Reaction & Dec 23 Core PCE",
+          "zh": "12/18 四巫日籌碼結算、Micron 財報反應與 12/23 核心 PCE"
+        },
+        "detail": {
+          "en": "Whether Micron's Dec 17 post-close HBM guidance sustains the semiconductor bounce and whether Dec 23 BEA PCE cools enough to pull US10Y back below 4.70% will set early-2027 positioning.",
+          "zh": "Micron 12/17 盤後財報能否延續半導體止跌契機，加上 12/23 核心 PCE 是否降溫並將 10Y 殖利率壓回 4.70% 下方，將定調跨年與 2027 年初資金方向。"
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "number": 1,
+      "id": "market-regime",
+      "category": "market",
+      "title": {
+        "en": "Market Regime & 5-Sector Strength Ratings",
+        "zh": "市場狀態與五大板塊強弱評級"
+      },
+      "subtitle": {
+        "en": "Part 01 · Regime Classification & Dominant Drivers",
+        "zh": "Market Regime & 5-Sector Strength"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "Risk Off · All Major Indices < 200D MA",
+        "zh": "Risk Off・主要指數全面失守 200 日線"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "SPY (12/16 Close)",
+            "zh": "美股大盤 SPY (12/16)"
+          },
+          "value": "$696.15",
+          "delta": "-3.95% 1W / -5.35% vs 200D",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "IWM Small Caps (12/16)",
+            "zh": "小型股 IWM (12/16)"
+          },
+          "value": "$258.54",
+          "delta": "-5.10% 1W / -7.67% vs 200D",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "^SOX Semis (12/16)",
+            "zh": "半導體 ^SOX (12/16)"
+          },
+          "value": "9,369.93",
+          "delta": "+1.54% 1W / -14.91% vs 200D",
+          "tone": "caution"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "As of 2026-12-16 close (Yahoo Finance): SPY fell -3.95% WoW to 696.15 (-10.65% off 52W high, -5.35% below 200D MA); QQQ fell -2.26% to 638.94 (-15.89% off high, -6.93% below 200D); ^IXIC fell -2.56% to 23,448.50; IWM slid -5.10% to 258.54 (-7.67% below 200D); SMH slipped -0.80% to 432.29 (-35.37% off 52W high), while SOXX (+0.95% to 136.84) and ^SOX (+1.54% to 9,369.93) rebounded modestly above their 20D MAs.",
+            "zh": "截至 2026-12-16 收盤（Yahoo Finance）：SPY 週跌 3.95% 收 696.15（距 52 週高回撤 10.65%、低於 200 日線 5.35%）；QQQ 週跌 2.26% 收 638.94（距高點 -15.89%、低於 200 日線 6.93%）；Nasdaq 週跌 2.56% 收 23,448.50；IWM 週跌 5.10% 收 258.54；SMH 週跌 0.80% 收 432.29（距 52 週高重挫 35.37%），惟 SOXX（+0.95%）與費半 ^SOX（+1.54%）短線站回 20 日線。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "5-Sector Strength Ratings — US Broad Market (SPY): Weak (correction >10%, below all MAs); Nasdaq (QQQ/^IXIC): Weak (deeper drawdown -15.9%, below 200D); Semiconductors (SMH/SOXX/^SOX): Bearish Structural / Stabilizing Short-Term (-35%+ off highs, but relative outperformer this week on AVGO); Small Caps (IWM): Weakest (rate- and credit-sensitive, -5.10% WoW); AI Concept Stocks: Diverging Weak (cash-burning neoclouds & software under pressure vs. profitable silicon leaders).",
+            "zh": "五大板塊強弱評級——美股大盤（SPY）：弱勢（進入 10% 修正區且失守全均線）；Nasdaq（QQQ/^IXIC）：弱勢（回撤逾 15% 且破 200 日線）；半導體（SMH/SOXX/^SOX）：中長線空頭但短線止穩（距高點仍跌逾 35%，惟本週受 AVGO 財報帶動相對抗跌）；小型股（IWM）：最弱（受利率與信用利差雙重打擊，週跌 5.10%）；AI 概念股：劇烈分化偏弱（高槓桿算力雲承壓、現金流晶片龍頭抗跌）。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Dominant 1–3 variables in one sentence: The market is currently governed by (1) a hawkish Fed tightening cycle with no 'Fed put' keeping US10Y near 4.84%–4.90%, (2) widening high-yield credit spreads (391 bps) colliding with AI data-center financing bottlenecks, and (3) a brutal market repricing of AI CapEx cash burn vs. realized ROI.",
+            "zh": "一句話主導變數：當前市場由三大力量主導——（1）聯準會重啟升息並淡化 Fed Put 使美債長端殖利率逼近 4.84%–4.90%、（2）高收益信用利差急擴至 391 bps 並衝擊 AI 資料中心融資鏈，以及（3）市場嚴格重估 AI 巨額資本支出與自由現金流兌現的落差。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Treat rallies back into the 20D/50D MAs on SPY ($718/$744) and QQQ ($646/$681) as opportunities to trim weak beta rather than signals to chase full risk-on exposure.",
+            "zh": "將 SPY（$718/$744）與 QQQ（$646/$681）反彈至 20/50 日線視為汰弱留強、調節高 Beta 倉位的機會，而非急於追價滿倉訊號。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "macro",
+      "category": "market",
+      "title": {
+        "en": "Macro Health Check: Fed, Rates, Inflation & Growth",
+        "zh": "總體經濟體檢：聯準會、利率、通膨與景氣"
+      },
+      "subtitle": {
+        "en": "Part 02 · Macro & Liquidity Diagnostics",
+        "zh": "Macro Health Check"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "Strong Growth · Sticky Inflation · Hawkish Fed",
+        "zh": "景氣強韌・通膨黏著・聯準會鷹派升息"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "US10Y / 10Y Real (FRED 12/15)",
+            "zh": "10Y 名目 / 實質利率 (12/15)"
+          },
+          "value": "4.84% / 2.77%",
+          "delta": "-17 / -11 bps 1W",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "Core CPI (Nov) / Core PCE (Oct)",
+            "zh": "核心 CPI (11月) / PCE (10月)"
+          },
+          "value": "2.93% / 3.26%",
+          "delta": "+0.24% / +0.29% MoM",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "ISM Mfg / Svc (Nov) & DXY (12/16)",
+            "zh": "ISM 製造/服務 (11月) & DXY"
+          },
+          "value": "55.4 / 55.8",
+          "delta": "DXY 106.58 (21M High)",
+          "tone": "caution"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Fed & Policy Pricing (FOMC 2026-12-09): The FOMC voted 12–0 to HIKE 25 bps to 4.00%–4.25% (second hike of 2026) and raised its end-2027 median dot by +50 bps to 4.60% (4.50%–4.75%), signaling further 2027 hikes. Chair Kevin Warsh framed the move as 'removing accommodation' and pushed back against any 'Fed put.'",
+            "zh": "聯準會立場與定價（2026-12-09 FOMC）：FOMC 以 12–0 全票通過升息 1 碼至 4.00%–4.25%（今年第二度升息），並將 2027 年底點陣圖中位數大幅上調 50 bps 至 4.60%（4.50%–4.75%）；主席 Kevin Warsh 定調此舉為「移除寬鬆」並明確回絕市場對 Fed Put 的依賴。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Rates & Dollar (FRED 2026-12-15; Investing.com 12/16): US2Y stood at 4.67% (-16 bps 1W, -17 bps 2W), US10Y at 4.84% (-17 bps 1W, -22 bps 2W; 2s10s spread +17 bps), and 10Y TIPS real yield at 2.77% (-11 bps 1W). On 2026-12-16, DXY jumped +0.81%–0.85% to 106.58–106.62 (21-month intraday high 106.65) as spot 10Y yields probed ~4.90%.",
+            "zh": "利率與美元（FRED 2026-12-15；Investing.com 12/16）：US2Y 報 4.67%（週降 16 bps）、US10Y 報 4.84%（週降 17 bps、2s10s 利差 +17 bps）、10Y 實質利率 2.77%。12/16 美元指數 DXY 急漲 0.81%–0.85% 至 106.58–106.62（盤中創 21 個月新高 106.65），現貨 10Y 殖利率再度逼近 4.90%。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Inflation, Labor & Activity (FRED; ISM): Core CPI (CPILFESL, Nov 2026) printed +2.93% YoY (+0.24% MoM); Core PCE (PCEPILFE, Oct 2026) ran hotter at +3.26% YoY (+0.29% MoM). Unemployment (UNRATE, Nov 2026) fell 0.1 ppt to 4.0%, Initial Claims (ICSA, 2026-12-05) came in at 193,000 (4W avg 191,750), ISM Manufacturing (Nov) hit 55.4% (New Orders 56.9%, Prices 70.2%), and ISM Services (Nov) climbed to 55.8% (New Orders 61.9%).",
+            "zh": "通膨、勞動與景氣（FRED；ISM）：11 月核心 CPI 年增 2.93%（月增 0.24%）、10 月核心 PCE 年增高達 3.26%（月增 0.29%）；11 月失業率降至 4.0%、12/05 當週初領失業金僅 19.3 萬人（四週均值 19.18 萬人）；11 月 ISM 製造業 55.4%（價格指數 70.2%）、服務業 55.8%（新訂單 61.9%）。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Economic momentum is unambiguously re-accelerating rather than flirting with recession, which is paradoxically toxic for high-duration equities: resilient growth plus 3.26% Core PCE locks in a 2.77% real yield and removes the Fed's ability to cushion equity drawdowns.",
+            "zh": "美國實體景氣呈現「再加速」而非衰退，對長久期股票反而形成「好消息變壞消息」的逆風：強勁內需疊加 3.26% 核心 PCE 鎖死了 2.77% 高實質利率，使聯準會完全缺乏出手托市空間。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Avoid fighting the Fed on long-duration unprofitable equities; keep 15%–20% in short-term Treasury bills (earning >4% with zero duration drag) until Core PCE confirms a clear disinflation turn.",
+            "zh": "切忌在升息週期逆勢抄底長久期無獲利成長股；維持 15%–20% 短期國債／現金部位（享逾 4% 無風險收益），靜待核心 PCE 明確回落。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "credit",
+      "category": "market",
+      "title": {
+        "en": "Credit Markets & AI Data-Center Financing",
+        "zh": "信用市場與 AI 資料中心融資壓力"
+      },
+      "subtitle": {
+        "en": "Part 03 · HY/BBB/IG Spreads & Refinancing Stress",
+        "zh": "Credit Markets & AI Financing"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "HY OAS 391 bps (+40 bps 2W) · Neocloud Strain",
+        "zh": "HY OAS 破 391 bps（兩週 +40 bps）・算力融資吃緊"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "US HY OAS (FRED 12/15)",
+            "zh": "美國高收益債 OAS (12/15)"
+          },
+          "value": "391 bps",
+          "delta": "+31 bps 1W / +40 bps 2W",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "BBB OAS (FRED 12/15)",
+            "zh": "BBB 企業債 OAS (12/15)"
+          },
+          "value": "128 bps",
+          "delta": "+8 bps 1W / +8 bps 2W",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "IG OAS (FRED 12/15) / CDX HY",
+            "zh": "投資級 IG OAS / CDX HY"
+          },
+          "value": "103 bps",
+          "delta": "+8 bps 1W · CDX HY Unverifiable",
+          "tone": "caution"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "FRED credit spreads as of 2026-12-15: ICE BofA US HY OAS (BAMLH0A0HYM2) surged to 3.91% (391 bps), widening +31.0 bps in 1 week (vs 12/08) and +40.0 bps in 2 weeks (vs 12/01). BBB OAS (BAMLC0A4CBBB) rose +8.0 bps (1W & 2W) to 128 bps, and IG OAS (BAMLC0A0CM) rose +8.0 bps to 103 bps. Live CDX HY index level is currently unverifiable from free public feeds.",
+            "zh": "FRED 信用利差（截至 2026-12-15）：美國高收益債 OAS 飆升至 3.91%（391 bps），單週急擴 31 bps、兩週急擴 40 bps；BBB 利差走闊 8 bps 至 128 bps；投資級債 IG OAS 走闊 8 bps 至 103 bps。CDX HY 即時報價目前無法驗證。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "AI infrastructure credit stress materialized this month: Nvidia-backed neocloud Nscale paused construction on its West Virginia Monarch Compute Campus (2026-12-09) citing unclosed project financing in tighter AI credit markets; CoreWeave carries ~$47.5B total debt principal with unsecured debt trading near ~15% yields; OpenAI approached banks mid-December to expand its revolving credit line amid cautious lender reception.",
+            "zh": "AI 資料中心融資裂縫具體浮現：獲 Nvidia 支持的算力雲 Nscale 於 12/09 宣布因專案融資尚未到位暫停西維吉尼亞 Monarch 園區施工；CoreWeave 總債務本金逼近 475 億美元且無擔保債殖利率高達約 15%；OpenAI 亦於 12 月中向銀行團洽談擴大循環信貸額度但面臨放貸審慎態度。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Credit is no longer diverging quietly from stocks — it is actively confirming the Risk Off selloff. While investment-grade spreads (103 bps) show no systemic corporate crisis yet, high-yield and private credit are clearly repricing leveraged GPU-cloud business models at a ~4.84% risk-free 10Y benchmark.",
+            "zh": "信用市場已不再與股市背離，而是直接確認 Risk Off 跌勢：雖然投資級債（103 bps）尚未出現全面企業違約恐慌，但高收益與私募信貸已在 4.84% 無風險利率環境下，開始對高槓桿算力租賃模式大幅要求風險溢價。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Avoid leveraged AI neoclouds, high-yield debt proxies, and debt-funded data-center developers; monitor HY OAS 425 bps and BBB OAS 145 bps as the next systemic escalation thresholds.",
+            "zh": "全面避開高槓桿 AI 算力雲、高收益債代理標的與高負債資料中心開發商；將 HY OAS 425 bps 與 BBB OAS 145 bps 設為下一道系統性警戒線。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "breadth",
+      "category": "market",
+      "title": {
+        "en": "Market Sentiment, Volatility & Technical Structure",
+        "zh": "市場情緒、波動率與技術結構"
+      },
+      "subtitle": {
+        "en": "Part 04 · VIX, VVIX, Put/Call & Moving-Average Diagnostics",
+        "zh": "Sentiment & Market Structure"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "Technical Breakdown · VIX 21.88 / VVIX 99.89",
+        "zh": "技術面破位・VIX 21.88 / VVIX 99.89"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "^VIX (12/17) / ^VVIX (12/16)",
+            "zh": "^VIX (12/17) / ^VVIX (12/16)"
+          },
+          "value": "21.88 / 99.89",
+          "delta": "VIX -16.6% 1W / +15.9% vs 200D",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "CBOE Equity Put/Call (12/15)",
+            "zh": "CBOE 個股 Put/Call (12/15)"
+          },
+          "value": "0.66",
+          "delta": "Total P/C ~1.04 (No Panic)",
+          "tone": "neutral"
+        },
+        {
+          "label": {
+            "en": "SMH / SOXX vs 52W High",
+            "zh": "SMH / SOXX 距 52 週高回撤"
+          },
+          "value": "-35.4% / -37.3%",
+          "delta": "SOXX +1.4% vs 20D MA",
+          "tone": "negative"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Volatility & Options (Yahoo Finance; YCharts/CBOE): ^VIX sat at 21.88 on 2026-12-17 (-16.58% vs 12/10 spike, but +2.62% above 50D MA 21.32 and +15.88% above 200D MA 18.88); ^VVIX stood at 99.89 on 12/16 (+0.56% 1W, +0.94% above 200D MA 98.96). CBOE Equity Put/Call ratio printed 0.66 on 2026-12-15 (vs 0.67 on 12/14, 0.58 earlier in Dec); composite Total P/C hovered near 1.04.",
+            "zh": "波動與選擇權（Yahoo Finance；YCharts/CBOE）：^VIX 於 12/17 報 21.88（較 12/10 高峰回落 16.58%，但仍高於 50 日線 21.32 與 200 日線 18.88）；^VVIX 於 12/16 報 99.89（逼近 100 警戒線）。12/15 CBOE 個股 Put/Call 比為 0.66、全市場總比約 1.04，尚未出現極端恐慌拋售。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Moving Averages & Volume (Yahoo Finance 2026-12-16): SPY (696.15) is below 20D (718.06), 50D (744.09), and 200D (735.48) on 1.06x avg volume; QQQ (638.94) sits below 20D (646.30), 50D (681.33), and 200D (686.51) on 0.89x volume; IWM (258.54) is below 20D/50D/200D (268.14/273.56/280.03) on 1.08x volume; SMH (432.29) sits -18.04% below 200D (527.42). Exact S&P 500 52W new highs/lows count and Mega-Cap exact attribution share are currently unverifiable.",
+            "zh": "均線與量能（Yahoo Finance 2026-12-16）：SPY（696.15，量比 1.06x）、QQQ（638.94，量比 0.89x）與 IWM（258.54，量比 1.08x）全面低於 20/50/200 日線；SMH（432.29）低於 200 日線達 18.04%。標普 500 確切 52 週新高新低家數與權值股精確貢獻占比目前無法驗證。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "This is an 'orderly grinding de-rating' rather than a VIX >30 capitulation flush: equity Put/Call at 0.66 and VIX at 21.88 show investors have not yet reached washout panic, meaning downside vulnerability persists into Dec 18 Quad Witching and thin Christmas-week liquidity.",
+            "zh": "目前屬於「有序但持續的估值下修」，而非 VIX 破 30 的恐慌性洗盤：個股 Put/Call 僅 0.66 且 VIX 在 21.88，顯示籌碼尚未徹底出清，面臨 12/18 四巫日與聖誕前夕量縮，短線仍有續探支撐風險。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Wait for either a clear technical reclaim of 20D/50D MAs on expanding volume OR a genuine capitulation flush (VIX >25–30, Equity P/C >0.85) before deploying cash reserves aggressively.",
+            "zh": "在指數帶量站回 20/50 日線，或出現真正恐慌洗盤訊號（VIX >25–30、個股 P/C >0.85）之前，不急於大規模動用現金部位。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "ai-capex",
+      "category": "ai",
+      "title": {
+        "en": "AI CapEx Cycle & Hyperscaler Cash Flow",
+        "zh": "AI 資本支出循環與雲端現金流"
+      },
+      "subtitle": {
+        "en": "Part 05 · Weekly New Disclosures Only (Oracle Q2 FY27)",
+        "zh": "AI CapEx Cycle (Weekly Updates)"
+      },
+      "statusTone": "caution",
+      "statusLabel": {
+        "en": "Oracle CapEx $30.8B / FCF -$24.4B · 2027 Slowdown Risk",
+        "zh": "Oracle 單季 CapEx $30.8B、FCF -$24.4B・2027 增速放緩"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "Oracle Q2 FY27 CapEx (12/14)",
+            "zh": "Oracle Q2 單季 CapEx (12/14)"
+          },
+          "value": "$30.8B",
+          "delta": "FY27 Guide $90B–$95B",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "Oracle Q2 FY27 FCF (12/14)",
+            "zh": "Oracle Q2 自由現金流 (12/14)"
+          },
+          "value": "-$24.4B",
+          "delta": "Positive FCF Target H2 FY28",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "2027E Global AI CapEx (Morningstar)",
+            "zh": "2027E 全球 AI CapEx (晨星)"
+          },
+          "value": "~$1.2T",
+          "delta": "+30% YoY (First Deceleration)",
+          "tone": "caution"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "This week's key disclosure — Oracle Q2 FY27 (reported 2026-12-14, Oracle IR): Total revenue rose +38% YoY to $22.1B (beating guidance by ~$1B), Cloud IaaS surged +146% YoY to $10.0B, and RPO stood at $638B (down modestly from $664B QoQ due to capacity delivery & remote-access rules, with $42B in new contracts including Google and Meta). However, quarterly CapEx surged to $30.8B (reaffirming FY27 CapEx of $90B–$95B) and FCF plunged to -$24.4B; Oracle relies on a $20B equity/debt raise plus ~$110B in customer prepayments/vendor financing to bridge until positive FCF in H2 FY28.",
+            "zh": "本週核心揭露——Oracle Q2 FY27 財報（2026-12-14，Oracle IR）：總營收年增 38% 至 221 億美元（優於指引近 10 億美元），OCI 雲端基礎設施暴增 146% 至 100 億美元，RPO 達 6,380 億美元（季減自 6,640 億美元，惟單季仍新簽含 Google、Meta 在內 420 億美元合約）；但單季 CapEx 飆至 308 億美元（重申全年 900–950 億美元）導致單季 FCF 轉為 -244 億美元，須仰賴 200 億美元股債籌資與約 1,100 億美元客戶預付／供應商融資支撐至 2028 下半財年才望轉正。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "No major new earnings update this week from Microsoft, Alphabet, Amazon, or Meta. Context from Q3 2026 filings (reported earlier): Top-4 combined CapEx hit ~$202B in Q3 alone, pushing Amazon, Alphabet, and Meta into negative/strained FCF while Microsoft remained positive. Fresh December 2026 Morningstar research projects 2027 AI CapEx reaching ~$1.2T (+30% YoY), marking the first growth-rate deceleration since 2023 as rising depreciation outpaces revenue growth.",
+            "zh": "Microsoft、Alphabet、Amazon、Meta 本週無重大更新（前季 Q3 2026 財報背景：四大巨頭單季合計 CapEx 達約 2,020 億美元，僅 Microsoft 維持正 FCF，其餘三家 FCF 轉負承壓）。晨星（Morningstar）12 月最新報告預估 2027 年 AI CapEx 達約 1.2 兆美元，但年增速將放緩至 30%，為 2023 年來首度減速，折舊潮正逐步超越營收增速。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "CapEx deployment is unmistakably outrunning organic cash conversion across hyperscalers, and markets are now penalizing negative-FCF expansion heavily rather than rewarding headline CapEx hikes.",
+            "zh": "雲端巨頭的資本投入速度已明顯快於內生現金流回收，市場定價邏輯已徹底反轉——不再為「加碼 CapEx」給出溢價，而是對負自由現金流與折舊壓力嚴格折價。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Within hyperscalers, prefer positive-FCF balance sheets (e.g., MSFT) over debt- and prepayment-dependent builders until FCF inflection visibility improves.",
+            "zh": "在雲端巨頭配置中，優先保留內生 FCF 仍為正值的標的（如 MSFT），對高度仰賴外部籌資與客戶預付款的擴張者維持嚴格折價評估。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "supply-chain",
+      "category": "ai",
+      "title": {
+        "en": "AI Supply Chain: Silicon, HBM & Networking",
+        "zh": "AI 供應鏈：晶片、HBM 與網通"
+      },
+      "subtitle": {
+        "en": "Part 06 · Weekly Updates (AVGO Beat & MU Dec 17 Earnings)",
+        "zh": "AI Supply Chain (Weekly Updates)"
+      },
+      "statusTone": "positive",
+      "statusLabel": {
+        "en": "AVGO Lifts FY27 AI Guide to $125B · MU Tonight",
+        "zh": "AVGO 上修 FY27 AI 指引至 $125B・MU 12/17 盤後登場"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "Broadcom FY27 AI Semi Guide",
+            "zh": "Broadcom FY27 AI 晶片指引"
+          },
+          "value": "$125B",
+          "delta": "Raised from $115B (12/09)",
+          "tone": "positive"
+        },
+        {
+          "label": {
+            "en": "Broadcom Q4 FY26 Revenue",
+            "zh": "Broadcom Q4 營收 (12/09)"
+          },
+          "value": "$35.4B",
+          "delta": "+97% YoY · Q1 Guide $38.7B",
+          "tone": "positive"
+        },
+        {
+          "label": {
+            "en": "Micron Q1 FY27 (12/17 AMC)",
+            "zh": "Micron Q1 財報 (12/17 盤後)"
+          },
+          "value": "~$61.5B Guide",
+          "delta": "2027 HBM Supply Sold Out",
+          "tone": "positive"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Broadcom (AVGO, reported 2026-12-09 with market digestion through Dec 11–15, Broadcom IR / Saxo): Fiscal Q4 revenue surged +97% YoY to $35.4B, Q1 FY27 revenue was guided to ~$38.7B, and management raised its FY27 AI semiconductor revenue forecast from $115B to $125B on hyperscaler custom accelerator (XPU) and networking demand.",
+            "zh": "Broadcom（AVGO，12/09 盤後發布並主導 12/11–12/15 市場消化，Broadcom IR / Saxo）：Q4 FY26 營收暴增 97% 至 354 億美元、Q1 指引 387 億美元，並因客製 AI 加速器與網通晶片需求強勁，將 FY27 AI 半導體營收預估由 1,150 億美元上修至 1,250 億美元。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Micron (MU) reports Q1 FY27 after the US close today (2026-12-17, prior revenue guide ~$61.5B ± $1.5B), entering with HBM supply reportedly sold out across 2027 and tighter 2027–2028 outlook. Nvidia (NVDA, reported Nov 17 at $115.8B rev, Vera Rubin NVL72 rollout) faced mid-December volatility on US chip export-control headlines. No major new weekly financial disclosures from AMD, TSMC, ASML, SK Hynix, Arista, Dell, or Super Micro this week.",
+            "zh": "Micron（MU）於今日（12/17）美股盤後公布 Q1 FY27 財報（前次營收指引約 615 億 ± 15 億美元），2027 全年 HBM 產能已傳全數售罄。Nvidia（11/17 已公布 Q3 營收 1,158 億美元與 Vera Rubin NVL72 放量）本週主要受美國出口管制雜音影響波動。AMD、TSMC、ASML、SK Hynix、Arista、Dell、Super Micro 本週無重大財報或數據更新。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Upstream silicon bottlenecks (custom ASICs, leading-edge foundry, HBM) remain genuinely tight even as equity multiples compress — explaining why ^SOX (+1.54% WoW) outperformed SPY (-3.95%) despite sitting -36% off 52-week highs.",
+            "zh": "即使半導體估值歷經逾 35% 修正，上游晶片瓶頸（客製 ASIC、先進製程、HBM）的基本面訂單仍真實吃緊，這正是本週費半（+1.54%）能逆勢跑贏大盤（-3.95%）的核心原因。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Use Micron's post-earnings gross-margin and HBM inventory commentary as the decisive test for whether the semiconductor relative bounce has legs.",
+            "zh": "以 Micron 盤後財報的毛利率指引與 HBM 庫存評論，作為檢驗半導體相對強勢能否延續的關鍵試金石。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "real-demand",
+      "category": "ai",
+      "title": {
+        "en": "Real AI Demand & Enterprise Adoption",
+        "zh": "AI 真實需求與企業採用"
+      },
+      "subtitle": {
+        "en": "Part 07 · Weekly Updates (OCI Growth vs. OpenAI Target Miss)",
+        "zh": "Real AI Demand (Weekly Updates)"
+      },
+      "statusTone": "neutral",
+      "statusLabel": {
+        "en": "Strong Cloud Compute · Frontier Model Share Shifting",
+        "zh": "雲端算力需求續強・基礎模型市佔劇烈洗牌"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "Oracle OCI IaaS (Q2 FY27)",
+            "zh": "Oracle OCI 雲端營收 (12/14)"
+          },
+          "value": "$10.0B",
+          "delta": "+146% YoY",
+          "tone": "positive"
+        },
+        {
+          "label": {
+            "en": "Anthropic ARR (Late 2026)",
+            "zh": "Anthropic 年化營收 (2026末)"
+          },
+          "value": "~$81B",
+          "delta": "Agentic Workflow Surge",
+          "tone": "positive"
+        },
+        {
+          "label": {
+            "en": "OpenAI Q4 Enterprise Pace",
+            "zh": "OpenAI Q4 企業營收進度"
+          },
+          "value": {
+            "en": "Below Target",
+            "zh": "低於內部目標"
+          },
+          "delta": {
+            "en": "Slowing Q4 Reported",
+            "zh": "傳第四季增速放緩"
+          },
+          "tone": "caution"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "This week's verified demand signal: Oracle reported Cloud Infrastructure (IaaS) revenue jumping +146% YoY to $10.0B and $42B in new cloud infrastructure signings in Q2 FY27 (2026-12-14, Oracle IR). Meanwhile, December media reports (Nasdaq / KuCoin) indicated OpenAI's annualized revenue tracked below internal targets at end-November with slower Q4 enterprise growth, contrasting with Anthropic's ~$81B ARR run rate disclosed around its November IPO. No new weekly API/enterprise spend disclosures from Microsoft, Google Gemini, or independent CIO panels this week.",
+            "zh": "本週可驗證需求訊號：Oracle 12/14 公布單季 OCI 基礎設施營收年增 146% 達 100 億美元並新簽 420 億美元大單；相對地，12 月多家財經媒體披露 OpenAI 11 月底年化營收落後內部目標且 Q4 企業端增速放緩，與 Anthropic 上市前後揭露的約 810 億美元 ARR 形成鮮明對比。Microsoft、Google Gemini 與獨立 CIO 調查本週無重大新數據更新。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Enterprise AI demand is real and scaling into tens of billions of ARR, but the frontier-model layer is no longer a risk-free monopoly: rapid market-share rotation between Anthropic and OpenAI increases counterparty concentration risk for single-tenant data centers.",
+            "zh": "企業 AI 真實需求規模已達數百億美元等級，但基礎模型層已進入劇烈市佔爭奪戰——Anthropic 與 OpenAI 的此消彼長，大幅提高了單一租戶資料中心與供應鏈的交易對手集中風險。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Prefer multi-tenant cloud and silicon enablers serving all frontier labs rather than concentrated single-lab infrastructure proxies.",
+            "zh": "優先配置服務多家主流模型的通用晶片與多租戶雲端基礎設施，降低單一模型實驗室市佔波動的集中風險。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "unit-economics",
+      "category": "ai",
+      "title": {
+        "en": "AI Unit Economics: GPU Rentals vs. Token Pricing",
+        "zh": "AI 單位經濟：GPU 租賃與推論成本"
+      },
+      "subtitle": {
+        "en": "Part 08 · Weekly Updates (Neocloud Rate Cards & Margin Squeeze)",
+        "zh": "AI Unit Economics (Weekly Updates)"
+      },
+      "statusTone": "caution",
+      "statusLabel": {
+        "en": "High Cluster Costs vs. Falling API Token Prices",
+        "zh": "算力建置成本高企・API 單價持續下行"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "CoreWeave Rate Card (H100/B200)",
+            "zh": "CoreWeave 牌價 (H100/B200)"
+          },
+          "value": "$8.07 / $14.38",
+          "delta": "Per GPU-hr (Whole-Node)",
+          "tone": "neutral"
+        },
+        {
+          "label": {
+            "en": "Nebius On-Demand (H100/B200)",
+            "zh": "Nebius 隨選牌價 (H100/B200)"
+          },
+          "value": "$4.50 / $8.50",
+          "delta": "Per GPU-hr (Granular)",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "AI Cloud Gross Margin (Weekly)",
+            "zh": "AI 雲端毛利率本週更新"
+          },
+          "value": {
+            "en": "No Major Update",
+            "zh": "本週無重大更新"
+          },
+          "delta": {
+            "en": "GPU Util. Unverifiable",
+            "zh": "最新稼動率無法驗證"
+          },
+          "tone": "neutral"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "No major new quarterly AI cloud gross-margin or utilization disclosures were released this week (exact industry-wide GPU utilization rate is currently unverifiable). Published December 2026 neocloud rate cards (CloudGPUHub) show wide pricing dispersion: CoreWeave lists ~$8.07/hr (H100), ~$14.38/hr (B200), and ~$18.80/hr (B300-class) primarily on whole-node/take-or-pay deals, while Nebius prices granular on-demand GPUs at ~$4.50/hr (H100) and ~$8.50/hr (B200). Meanwhile, consumer and API token pricing continues trending sharply lower on model competition.",
+            "zh": "本週無重大新季報揭露 AI 雲端毛利率與全產業 GPU 稼動率（目前無法驗證）。依 2026 年 12 月公開算力雲牌價（CloudGPUHub），市場定價顯著分化：CoreWeave 整機牌價約 H100 $8.07/時、B200 $14.38/時、B300 級 $18.80/時（主力為長約鎖定）；Nebius 單卡隨選僅約 H100 $4.50/時、B200 $8.50/時；同時下游 API Token 售價受模型競爭持續下探。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "The scissor gap between expensive, debt-financed next-gen GPU clusters (plus accelerating depreciation) and falling downstream API token prices explains why neocloud financing (Nscale) is seizing up and why OpenAI's reported ~$45B annual burn is drawing investor pushback.",
+            "zh": "上游高昂的舉債建置／折舊成本與下游不斷壓低的 Token 單價之間形成「剪刀差」，直接解釋了為何算力雲專案融資開始卡關（Nscale），以及市場為何對 OpenAI 年燒 450 億美元出現明顯反彈。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Demand clear take-or-pay contract quality and low financing leverage when evaluating any AI cloud operator; avoid assuming spot GPU rental margins remain elevated.",
+            "zh": "評估任何 AI 雲端營運商時，須嚴格檢核長約客戶信用與融資槓桿，切勿假設高毛利算力租賃紅利可無限延續。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "funding-ipo",
+      "category": "ai",
+      "title": {
+        "en": "AI Private Funding, Credit & Mega-IPO Pulse",
+        "zh": "AI 融資、二級市場與超級 IPO 動態"
+      },
+      "subtitle": {
+        "en": "Part 09 · Weekly Updates (OpenAI Round Stall, Nscale Pause & Mega-IPOs)",
+        "zh": "AI Funding & IPO Pulse"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "OpenAI Cuts Valuation to $1.25T · Liquidity Absorbed",
+        "zh": "OpenAI 募資降估值至 $1.25T・超級 IPO 抽離市場流動性"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "OpenAI Dec Round (Reported)",
+            "zh": "OpenAI 12 月募資進展"
+          },
+          "value": "$11B / $20B",
+          "delta": "Target Cut >$1.4T → $1.25T",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "Anthropic IPO (Nov 19, 2026)",
+            "zh": "Anthropic 歷史最大 IPO"
+          },
+          "value": "$81.3B Raised",
+          "delta": "Mkt Cap ~$1.5T–$1.64T",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "SpaceX / xAI (SPCX, Jun 2026)",
+            "zh": "SpaceX / xAI 上市現況"
+          },
+          "value": "~$2.0T Cap",
+          "delta": "$75B IPO · Trading Near Open",
+          "tone": "neutral"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "This week's major private-funding update (KuCoin / Dealroom / Goremy, Dec 2026): OpenAI scaled back the valuation target on its $20B pre-IPO round from >$1.4T to $1.25T, with reports the raise stalled near $11B amid ~$45B projected annual cash burn and Anthropic competition; OpenAI also approached banks mid-December to expand a revolving credit line ahead of confidentially filed H1 2027 IPO plans.",
+            "zh": "本週重大一級融資動態（KuCoin / Dealroom / Goremy，2026 年 12 月）：OpenAI 將 200 億美元 IPO 前募資估值目標由逾 1.4 兆美元下修至 1.25 兆美元，傳受年燒約 450 億美元與 Anthropic 競爭影響，募資暫卡在約 110 億美元；同時 OpenAI 於 12 月中向銀行團洽談擴大循環信貸，仍規劃 2027 上半年掛牌。"
+          }
+        },
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Mega-IPO & Neocloud backdrop: Anthropic completed the largest IPO in history on 2026-11-19 ($81.3B raised; market cap ~$1.5T–$1.64T), following SpaceX's June 12, 2026 IPO (SPCX, ~$75B raised, ~$2T cap integrating xAI/Grok). Meanwhile, Nscale halted its West Virginia campus on Dec 9 due to unclosed project debt and dropped its Anyscale acquisition; CoreWeave (~$47.5B debt) and Nebius (~$14B non-current debt) had no major new deals reported this specific week.",
+            "zh": "超級 IPO 與算力雲背景：Anthropic 於 11/19 完成史上最大 IPO（募資 813 億美元，市值約 1.5–1.64 兆美元），接棒 6 月上市的 SpaceX/xAI（SPCX，募資 750 億美元，市值約 2 兆美元）。算力雲方面，Nscale 於 12/09 停工並取消收購 Anyscale；CoreWeave（負債約 475 億美元）與 Nebius（長期負債約 140 億美元）本週無新增重大交易。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Over $156B in 2026 mega-IPO issuance (Anthropic + SpaceX) has already drained massive public tech liquidity — a classic late-cycle liquidity-absorption pattern — and OpenAI's valuation reset confirms private-market price discovery has turned sharply selective.",
+            "zh": "Anthropic 與 SpaceX 兩大超級 IPO 已在 2026 年抽離逾 1,560 億美元公開科技資金，正是典型景氣末段「供給吸乾流動性」特徵；OpenAI 募資降估值更證實一級市場定價已轉為高度嚴苛。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Treat OpenAI's credit-line outcome and H1 2027 IPO pricing as a primary sentiment barometer for the entire AI infrastructure stack.",
+            "zh": "將 OpenAI 銀行信貸結果與 2027 上半年 IPO 定價動向，列為整體 AI 基礎設施族群最重要的資金風向球。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "bubble-breakdown",
+      "category": "flow",
+      "title": {
+        "en": "AI Bubble Thermometer Breakdown & 1995–2002 Analogy",
+        "zh": "AI 泡沫溫度計逐項拆解與 1995–2002 類比"
+      },
+      "subtitle": {
+        "en": "Part 10 · Fixed 4×25 Scoring (Total: 76/100) & Historical Framing",
+        "zh": "AI Bubble Thermometer (76/100) & Historical Analogy"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "76/100 (+8 WoW) · Late-Stage Inflection",
+        "zh": "76/100（週升 8 分）・末段轉折承壓"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "Val/Struct (16) + CapEx/ROI (20)",
+            "zh": "估值結構 (16) + 投入變現 (20)"
+          },
+          "value": "36 / 50",
+          "delta": "-1 / +3 WoW",
+          "tone": "caution"
+        },
+        {
+          "label": {
+            "en": "Credit/Fin (21) + Policy/Ext (19)",
+            "zh": "信用融資 (21) + 外部政策 (19)"
+          },
+          "value": "40 / 50",
+          "delta": "+4 / +2 WoW",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "Composite Bubble Score",
+            "zh": "泡沫溫度計總分"
+          },
+          "value": "76 / 100",
+          "delta": "+8 pts WoW (vs 68)",
+          "tone": "negative"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Scorecard breakdown (Total = 76/100): (1) Valuation & Market Structure = 16/25 (-1 WoW: SMH -35.4% and QQQ -15.9% deflated peak froth, offset by elevated Shiller CAPE, $1.5T+ Anthropic valuation, and all indices <200D MA); (2) AI CapEx & Monetization = 20/25 (+3 WoW: Oracle -$24.4B Q2 FCF, Big-4 Q3 negative FCF breadth, OpenAI target miss, Morningstar 2027 deceleration); (3) Credit & Financing = 21/25 (+4 WoW: HY OAS 391 bps / +40 bps 2W, Nscale pause, CoreWeave 15% unsecured debt, OpenAI funding cut); (4) External & Policy = 19/25 (+2 WoW: Dec 9 Fed hike to 4.00%–4.25%, 4.84% US10Y, 2.77% real yield, DXY 106.65, chip export rules).",
+            "zh": "四構面逐項計分（合計 76/100）：（1）估值與市場結構 16/25（-1：SMH 回撤 35.4% 釋放部分泡沫，但席勒 CAPE 仍高、Anthropic 估值逾 1.5 兆且全指數破 200 日線）；（2）AI 資本支出與變現 20/25（+3：Oracle 單季 FCF -244 億、巨頭 FCF 轉負、OpenAI 營收低於目標、2027 增速放緩預警）；（3）信用與融資脆弱性 21/25（+4：HY OAS 391 bps 兩週急擴 40 bps、Nscale 停工、CoreWeave 無擔保債 15% 殖利率、OpenAI 降估值）；（4）外部與政策風險 19/25（+2：聯準會升息、US10Y 4.84%、實質利率 2.77%、DXY 106.65、出口管制）。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "1995–2002 Tech Cycle Analogy: Current dynamics resemble late-1999 to mid-2000 — Fed rate hikes colliding with massive telecom/infrastructure CapEx, peak mega-IPOs absorbing liquidity, vendor/debt financing stress emerging in tier-2 builders, and a widening gap between hardware buildouts and cash-flow payback. Crucial caveat: historical analogies cannot be assumed to repeat on the exact same path, because today's AI leaders generate far larger verified revenues (e.g., NVDA $115.8B/qtr, AVGO $125B FY27 AI guide, Anthropic ~$81B ARR) than 2000-era dot-coms.",
+            "zh": "1995–2002 科技週期類比：當前特徵最接近 1999 年底至 2000 年中——聯準會升息撞上龐大基建資本支出、超級 IPO 抽離資金、二線基建商浮現債務與供應商融資壓力、硬體投入快於現金流回收。重要註明：歷史類比絕不能假設完全照相同路徑發展，因本輪龍頭具備真實且龐大的營收基礎（如 NVDA 單季 1,158 億美元、AVGO FY27 AI 指引 1,250 億美元、Anthropic 約 810 億美元 ARR），與 2000 年純題材網路股存在本質差異。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Above 75/100, shift from 'buy every dip' to 'capital preservation & quality upgrade': demand net-cash balance sheets and verified earnings power.",
+            "zh": "溫度計站上 75 分後，操作紀律須由「逢跌必買」切換為「守住資本與汰弱留強」，嚴守淨現金體質與已兌現獲利門檻。"
+          }
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "risk-light",
+      "category": "flow",
+      "title": {
+        "en": "Risk Light & Multi-Signal Resonance Audit",
+        "zh": "風險燈號與多項訊號共振檢核"
+      },
+      "subtitle": {
+        "en": "Part 11 · Absolute Levels + 1–2 Week Velocity Check",
+        "zh": "Risk Light Resonance Audit"
+      },
+      "statusTone": "negative",
+      "statusLabel": {
+        "en": "🟠 Orange Alert · 6 of 9 Risk Signals Active",
+        "zh": "🟠 警戒橘燈・9 項核心訊號已有 6 項亮燈"
+      },
+      "kpis": [
+        {
+          "label": {
+            "en": "Rates Trigger (US10Y > 4.7%)",
+            "zh": "利率訊號 (US10Y > 4.7%)"
+          },
+          "value": "TRIGGERED",
+          "delta": "4.84% (Real 2.77%)",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "Credit Trigger (HY > 350 / +40bps)",
+            "zh": "信用訊號 (HY > 350 / 兩週+40)"
+          },
+          "value": "TRIGGERED",
+          "delta": "391 bps (+40 bps 2W)",
+          "tone": "negative"
+        },
+        {
+          "label": {
+            "en": "Vol Trigger (VIX > 25 / 30)",
+            "zh": "波動訊號 (VIX > 25 / 30)"
+          },
+          "value": "WATCHING",
+          "delta": "VIX 21.88 / VVIX 99.89",
+          "tone": "caution"
+        }
+      ],
+      "items": [
+        {
+          "tag": "Fact",
+          "text": {
+            "en": "Absolute level + 1–2 week velocity checklist (FRED 12/15, Yahoo Finance 12/16–17): [ACTIVE] US10Y 4.84% (>4.7% alert, though -22 bps 2W); [ACTIVE] 10Y real yield 2.77%; [ACTIVE] HY OAS 391 bps (breached 330–350 bps AND jumped +40 bps in 2W); [ACTIVE] QQQ/SMH/SOXX/SPY/IWM all below 50D & 200D MAs; [ACTIVE] Data-center credit friction (Nscale pause, CoreWeave 15% unsecured debt); [ACTIVE] Mega-IPOs absorbed ($81.3B Anthropic, $75B SpaceX). [NOT YET ACTIVE] BBB OAS (128 bps, +8 bps 2W), VIX (21.88 < 25/30) & VVIX (99.89), Core AI silicon fundamentals (AVGO raised guide).",
+            "zh": "絕對水位＋1–2 週速率逐項檢核（FRED 12/15、Yahoo Finance 12/16–17）：【已觸發】US10Y 4.84%（突破 4.7% 警戒，惟兩週回落 22 bps）；【已觸發】10Y 實質利率 2.77%；【已觸發】HY OAS 391 bps（既破 330–350 bps 又兩週急擴 40 bps）；【已觸發】QQQ/SMH/SOXX/SPY/IWM 全落 50/200 日線下方；【已觸發】資料中心信用受阻（Nscale 停工、CoreWeave 債息 15%）；【已觸發】超級 IPO 抽水（Anthropic $81.3B、SpaceX $75B）。【尚未失控】BBB OAS（128 bps、兩週僅 +8 bps）、VIX（21.88 未破 25/30）與 VVIX（99.89）、一線晶片基本面（AVGO 上修指引）。"
+          }
+        },
+        {
+          "tag": "Inference",
+          "text": {
+            "en": "Six concurrent triggers establish genuine multi-signal resonance — meaning investors MUST NOT dismiss this drawdown as routine noise. However, the absence of VIX >25 panic, BBB/IG contagion, or core semiconductor earnings collapse keeps the light at Orange rather than Red.",
+            "zh": "六項核心指標同步亮燈已構成明確的多訊號共振，絕不可視為一般技術性拉回；惟因 VIX 尚未破 25、投資級債未見恐慌且晶片龍頭獲利未崩潰，暫定「警戒橘燈」而非全面撤退之紅燈。"
+          }
+        },
+        {
+          "tag": "Action",
+          "text": {
+            "en": "Operate in Orange Risk-Control Protocol: cap net equity exposure around 60%–70%, eliminate margin leverage, and pre-set a Red-Light downgrade rule if HY OAS >425 bps AND VIX >25 simultaneously.",
+            "zh": "啟動橘燈風控紀律：將股票淨曝險收斂至 60%–70%、全面歸零融資槓桿，並預設紅燈觸發規則——若 HY OAS 突破 425 bps 且 VIX 同步站上 25，立即執行進一步防禦減碼。"
+          }
+        }
+      ]
+    }
+  ],
+  "top5Events": {
+    "number": 12,
+    "id": "top-5-events",
+    "title": {
+      "en": "Top 5 Market-Moving Events",
+      "zh": "本週真正重要的 5 件事"
+    },
+    "subtitle": {
+      "en": "Part 12 · Events, Sources, Facts, Market Focus & Trend Impact",
+      "zh": "Top 5 Market-Moving Events"
+    },
+    "events": [
+      {
+        "rank": 1,
+        "date": "12/09–16",
+        "title": {
+          "en": "Fed Hikes 25 bps to 4.00%–4.25% & Lifts 2027 Dot to 4.60%; DXY Hits 21-Month High",
+          "zh": "聯準會升息 1 碼至 4.00%–4.25% 並將 2027 點陣圖上調至 4.60%，DXY 創 21 個月新高"
+        },
+        "impact": {
+          "en": "Bearish Duration, Small Caps (IWM -5.1%) & Broad Equities (SPY -3.95%)",
+          "zh": "利空長久期資產、小型股 (IWM -5.1%) 與大盤 (SPY -3.95%)"
+        },
+        "tag": "Fact",
+        "summary": {
+          "en": "Sources: Federal Reserve SEP / MUFG / Investing.com. The FOMC unanimously hiked 25 bps on Dec 9, raised end-2027 median dots +50 bps to 4.60%, and Chair Kevin Warsh dismissed reliance on a 'Fed put.' By Dec 16, DXY surged to 106.58–106.65 and spot 10Y yields probed ~4.90% (FRED 12/15 close 4.84%). Markets care because tightening without a Fed put removes the equity valuation floor.",
+          "zh": "來源：Federal Reserve SEP / MUFG / Investing.com。FOMC 於 12/09 全票升息 1 碼並將 2027 點陣圖上修 50 bps 至 4.60%，主席 Kevin Warsh 強調移除寬鬆與淡化 Fed Put；12/16 美元指數衝上 106.58–106.65、10Y 殖利率回探 4.90%（FRED 12/15 收 4.84%）。市場高度在意政策底消失對估值上限的直接壓縮。"
+        },
+        "implication": {
+          "en": "Trend-changing: Confirms a shift from 'Late Cycle' into 'Risk Off' as tighter monetary policy actively re-prices equity multiples and credit spreads.",
+          "zh": "改變趨勢：明確將市場由 Late Cycle 推向 Risk Off，貨幣緊縮正主導股市估值與信用利差全面重定價。"
+        }
+      },
+      {
+        "rank": 2,
+        "date": "12/14",
+        "title": {
+          "en": "Oracle Q2 FY27: Cloud IaaS Surges +146% to $10B, but $30.8B CapEx Drives -$24.4B FCF",
+          "zh": "Oracle 財報：OCI 雲端暴增 146% 至 100 億美元，但單季 308 億 CapEx 拖累 FCF 至 -244 億美元"
+        },
+        "impact": {
+          "en": "Mixed Cloud / Bearish Cash-Burning AI Builders",
+          "zh": "雲端需求強勁但重擊負現金流 AI 擴張估值"
+        },
+        "tag": "Fact",
+        "summary": {
+          "en": "Source: Oracle IR / Nasdaq (2026-12-14). Oracle beat revenue by ~$1B ($22.1B, +38% YoY) and signed $42B in new cloud contracts (RPO $638B), yet quarterly CapEx hit $30.8B (FY27 guide $90B–$95B) and FCF sank to -$24.4B with positive FCF pushed out to H2 FY28. Markets care because Oracle exemplifies the industry-wide tension between booming AI demand and massive upfront cash burn.",
+          "zh": "來源：Oracle IR / Nasdaq（2026-12-14）。營收 221 億美元優於預期近 10 億美元且新簽 420 億美元雲端合約（RPO 6,380 億美元），但單季 CapEx 飆至 308 億美元、FCF 巨虧 244 億美元且正 FCF 延至 FY28 下半年。市場聚焦 AI 基礎設施「高營收成長但極端燒錢」的結構性矛盾。"
+        },
+        "implication": {
+          "en": "Reinforces existing trend: Accelerates the market's rotation away from negative-FCF CapEx spenders toward self-funded balance sheets.",
+          "zh": "強化既有趨勢：加速資金撤離負自由現金流擴張股，強化市場對 AI 投資回報期與現金流品質的嚴苛篩選。"
+        }
+      },
+      {
+        "rank": 3,
+        "date": "12/09–15",
+        "title": {
+          "en": "US HY OAS Surges +40 bps in 2W to 391 bps as Nscale Pauses West Virginia AI Campus",
+          "zh": "高收益債利差兩週急擴 40 bps 至 391 bps，Nscale 因融資未到位暫停西維吉尼亞 AI 園區"
+        },
+        "impact": {
+          "en": "Bearish AI Neoclouds, High-Yield Credit & Small Caps",
+          "zh": "利空 AI 算力雲、高收益債與小型股"
+        },
+        "tag": "Fact",
+        "summary": {
+          "en": "Sources: FRED (BAMLH0A0HYM2, 2026-12-15) / Mean.ceo / TechNexus. HY OAS jumped to 391 bps (+31 bps 1W / +40 bps 2W), coinciding with Nvidia-backed Nscale pausing its Mason County, WV Monarch Compute Campus (central to a $44.6B Anthropic capacity deal), dropping its Anyscale acquisition, and freezing hiring while awaiting Q1 2027 project debt closure. Markets care because project-finance bottlenecks can directly slow AI cluster delivery.",
+          "zh": "來源：FRED（2026-12-15）/ Mean.ceo / TechNexus。HY OAS 升至 391 bps（單週 +31 bps、兩週 +40 bps），同時獲 Nvidia 支持的 Nscale 因專案融資未到位暫停西維吉尼亞 Monarch 園區（攸關 Anthropic 446 億美元算力合約）、取消收購 Anyscale 並凍結招聘。市場擔憂債市緊縮將實質卡住算力交付進度。"
+        },
+        "implication": {
+          "en": "Trend-changing warning: First concrete proof that tightening credit markets are starting to constrain physical AI data-center buildouts.",
+          "zh": "具趨勢轉折意義：首次出現信用緊縮實質拖延 AI 資料中心實體建置的具體案例，大幅推升融資脆弱性評分。"
+        }
+      },
+      {
+        "rank": 4,
+        "date": "12/09–15",
+        "title": {
+          "en": "Broadcom Raises FY27 AI Semiconductor Outlook to $125B After +97% YoY Revenue Surge",
+          "zh": "Broadcom 單季營收暴增 97% 並上修 FY27 AI 晶片指引至 1,250 億美元，支撐費半止穩"
+        },
+        "impact": {
+          "en": "Bullish Custom Silicon & Networking (^SOX +1.54%, SOXX +0.95%)",
+          "zh": "利多客製晶片與高速網通（^SOX +1.54%、SOXX +0.95%）"
+        },
+        "tag": "Fact",
+        "summary": {
+          "en": "Sources: Broadcom IR / Saxo / Yahoo Finance. Broadcom delivered $35.4B Q4 FY26 revenue (+97% YoY), guided Q1 FY27 to $38.7B, and raised FY27 AI semiconductor revenue guidance from $115B to $125B. Markets care because it proves hyperscaler silicon orders remain rock-solid despite broader macro/credit turbulence.",
+          "zh": "來源：Broadcom IR / Saxo / Yahoo Finance。Q4 FY26 營收達 354 億美元（年增 97%）、Q1 指引 387 億美元，並將 FY27 AI 晶片預測由 1,150 億上修至 1,250 億美元。市場視其為驗證雲端巨頭對上游核心晶片需求仍未轉弱的關鍵證據。"
+        },
+        "implication": {
+          "en": "Does not reverse macro Risk Off, but cushions semiconductor downside and confirms a sharp split between silicon winners and levered infrastructure buyers.",
+          "zh": "尚不足以單獨扭轉總經 Risk Off，但為半導體提供下檔支撐，並確立「上游高毛利晶片賣家 vs. 下游高槓桿買家」的劇烈分化。"
+        }
+      },
+      {
+        "rank": 5,
+        "date": "12/11–16",
+        "title": {
+          "en": "OpenAI Cuts Funding Valuation Target to $1.25T as $20B Round Reportedly Stalls Near $11B",
+          "zh": "OpenAI 傳下修募資估值至 1.25 兆美元且 200 億美元融資暫卡 110 億美元"
+        },
+        "impact": {
+          "en": "Bearish Private AI Multiples & Pre-IPO Sentiment",
+          "zh": "壓抑一級 AI 估值倍數與 2027 IPO 市場情緒"
+        },
+        "tag": "Inference",
+        "summary": {
+          "en": "Sources: KuCoin / Dealroom / Goremy (Dec 2026). OpenAI reportedly lowered its target valuation from >$1.4T to $1.25T amid ~$45B projected annual cash burn, slower Q4 enterprise revenue growth, and fierce competition from newly public Anthropic (~$81B ARR), while approaching banks to expand its credit revolver ahead of an H1 2027 IPO. Markets care because OpenAI is the anchor customer behind hundreds of billions in compute commitments.",
+          "zh": "來源：KuCoin / Dealroom / Goremy（2026 年 12 月）。OpenAI 傳受年燒約 450 億美元、Q4 企業營收放緩及已上市之 Anthropic（ARR 約 810 億美元）競爭衝擊，將 200 億美元募資目標估值由逾 1.4 兆下調至 1.25 兆美元（目前約到位 110 億），並洽談擴大銀行循環信貸。市場高度關注其作為數千億美元算力合約核心大客戶的履約續航力。"
+        },
+        "implication": {
+          "en": "Reinforces late-cycle scrutiny: Private AI valuations are no longer immune to cash-burn math, capping speculative multiple expansion across the AI ecosystem.",
+          "zh": "強化末段審視趨勢：一級市場不再無條件為燒錢換市佔買單，直接封鎖整體 AI 題材的投機性估值擴張空間。"
+        }
+      }
+    ]
+  },
+  "nextWeekScenarios": {
+    "number": 13,
+    "id": "scenarios",
+    "title": {
+      "en": "Next-Week 3-Scenario Matrix",
+      "zh": "下週三種機率情境推演"
+    },
+    "subtitle": {
+      "en": "Part 13 · Probability-Weighted Paths (Dec 18 – Dec 24)",
+      "zh": "Next-Week Scenario Matrix (12/18 – 12/24)"
+    },
+    "scenarios": [
+      {
+        "name": {
+          "en": "Scenario A · Risk On",
+          "zh": "情境 A：Risk On 延續反彈"
+        },
+        "label": {
+          "en": "MU HBM Blowout + Cool Dec 23 Core PCE Spark Oversold Relief Rally",
+          "zh": "MU 財報驚豔＋12/23 核心 PCE 降溫，觸發超跌反彈"
+        },
+        "probability": 20,
+        "tone": "emerald",
+        "trigger": {
+          "en": "Micron (12/17 AMC) beats on HBM margins/guidance, Quad Witching (12/18) clears dealer gamma cleanly, and BEA Core PCE (12/23) prints <=0.20% MoM pulling US10Y back below 4.70% and HY OAS below 375 bps.",
+          "zh": "Micron（12/17 盤後）HBM 毛利與指引大幅優於預期、12/18 四巫日順利消化賣壓，且 12/23 BEA 核心 PCE 月增 <=0.20% 帶動 US10Y 回落至 4.70% 下方、HY OAS 收斂至 375 bps 以下。"
+        },
+        "marketImpact": {
+          "en": "SPY rebounds +2%–3% toward its 20D MA ($718); VIX compresses below 18; DXY retreats from 106.6 overbought RSI (~74).",
+          "zh": "SPY 向上反彈 2%–3% 挑戰 20 日線（$718），VIX 壓回 18 下方，超買美元指數自 106.6 高檔回落。"
+        },
+        "aiImpact": {
+          "en": "SMH and SOXX extend leadership above 20D MAs ($436/$135), pulling mega-cap tech back into year-end window dressing.",
+          "zh": "SMH 與 SOXX 續站穩 20 日線領漲，帶動大型科技權值出現年底作帳修復。"
+        },
+        "action": {
+          "en": "Use strength toward 50D MAs to upgrade portfolio quality rather than chasing leverage; focus selective adds on cash-rich silicon winners.",
+          "zh": "趁反彈至 50 日線區間汰弱留強而非盲目加槓桿，僅小幅聚焦具實質現金流的半導體龍頭。"
+        }
+      },
+      {
+        "name": {
+          "en": "Scenario B · Range-Bound",
+          "zh": "情境 B：低檔震盪整理"
+        },
+        "label": {
+          "en": "In-Line MU & PCE · Thin Holiday Chop Below 50D MAs",
+          "zh": "MU 與 PCE 大致符合預期・聖誕前夕量縮弱勢震盪"
+        },
+        "probability": 50,
+        "tone": "amber",
+        "trigger": {
+          "en": "Micron meets lofty expectations without a fresh upside shock; Dec 23 Core PCE prints ~0.25% MoM; US10Y oscillates in 4.75%–4.92%; HY OAS holds 380–405 bps through the Dec 24 early close.",
+          "zh": "Micron 財報符合高預期但缺額外驚喜、12/23 核心 PCE 月增約 0.25%，US10Y 於 4.75%–4.92% 區間盤整、HY OAS 維持 380–405 bps 至 12/24 聖誕前夕提前休市。"
+        },
+        "marketImpact": {
+          "en": "SPY chops between $680 and $715 on fading pre-holiday liquidity; small caps (IWM) stay heavy; VIX hovers 19–24.",
+          "zh": "SPY 於 $680–$715 區間量縮震盪，小型股 IWM 續弱，VIX 維持 19–24 高檔整理。"
+        },
+        "aiImpact": {
+          "en": "Sharp internal bifurcation persists: profitable silicon (AVGO/TSM/NVDA) holds ranges while levered neoclouds and cash-burning AI names lag.",
+          "zh": "AI 內部劇烈分化延續：高毛利晶片龍頭區間抗跌，高槓桿算力雲與負現金流題材股持續陰跌。"
+        },
+        "action": {
+          "en": "Hold Orange-Light discipline (60%–70% net equity, 15%–20% T-bills/cash) and avoid forcing trades in thin Dec 23–24 liquidity.",
+          "zh": "嚴守橘燈紀律（60%–70% 股票淨曝險、15%–20% 短債現金），避免於 12/23–12/24 假期低量環境頻繁進出。"
+        }
+      },
+      {
+        "name": {
+          "en": "Scenario C · Risk Off",
+          "zh": "情境 C：Risk Off 加劇"
+        },
+        "label": {
+          "en": "Hot Core PCE (>0.30%) or Credit Spillover Breaks US10Y > 5.0% & VIX > 25",
+          "zh": "核心 PCE 過熱或信用外溢，US10Y 衝破 5.0% 且 VIX 破 25"
+        },
+        "probability": 30,
+        "tone": "rose",
+        "trigger": {
+          "en": "Core PCE (12/23) surprises >=0.32% MoM (or MU disappoints on margins/demand), pushing US10Y toward/above 5.00%, HY OAS above 425 bps, and VIX spiking >25–30 in thin pre-Christmas order books.",
+          "zh": "12/23 核心 PCE 月增 >=0.32%（或 MU 毛利指引失色），推升 US10Y 逼近突破 5.00%、HY OAS 急擴突破 425 bps，VIX 在假期薄量中急升突破 25–30。"
+        },
+        "marketImpact": {
+          "en": "SPY drops another 3%–5% toward $660–$670; IWM tests 52W lows ($240); Risk Light escalates from Orange to Red.",
+          "zh": "SPY 再跌 3%–5% 下探 $660–$670，IWM 回測 52 週低點（$240），風險燈號正式由橘燈升級紅燈。"
+        },
+        "aiImpact": {
+          "en": "Renewed forced de-leveraging hits SMH below $400 and triggers acute credit markdowns across neocloud debt and recent mega-IPOs.",
+          "zh": "系統化去槓桿拖累 SMH 跌破 $400，並引發算力雲債務與近期超級 IPO 標的劇烈估值重挫。"
+        },
+        "action": {
+          "en": "Trigger Red-Light protocol: cut net equity exposure below 50%, add index downside hedges, and wait for VIX >30 capitulation before staging long-term buys.",
+          "zh": "立即啟動紅燈防禦：將股票淨曝險壓低至 50% 以下並增加指數保護部位，耐心等待 VIX 破 30 恐慌出清再分批撿拾長線核心資產。"
+        }
+      }
+    ]
+  },
+  "top8Watchlist": {
+    "number": 14,
+    "id": "watchlist",
+    "title": {
+      "en": "Top 8 Next-Week Watchpoints & Tactical Playbook",
+      "zh": "下週最重要的 8 個觀察點與操作框架"
+    },
+    "subtitle": {
+      "en": "Part 14 · Ranked by Importance (Dec 18 – Dec 24)",
+      "zh": "Top 8 Watchpoints (Ranked by Importance)"
+    },
+    "tickers": [
+      {
+        "symbol": "US10Y",
+        "name": {
+          "en": "US 10-Year Treasury Yield",
+          "zh": "美國 10 年期公債殖利率"
+        },
+        "sector": {
+          "en": "Macro Rates",
+          "zh": "總經利率"
+        },
+        "role": {
+          "en": "#1 Priority Watchpoint",
+          "zh": "第 1 優先觀察"
+        },
+        "priceRef": "4.84% (12/15)",
+        "keyLevel": {
+          "en": "Relief < 4.70% / Crisis > 5.00%",
+          "zh": "緩解 < 4.70% / 危機 > 5.00%"
+        },
+        "catalyst": {
+          "en": "Dec 23 BEA Core PCE & Final GDP (8:30 AM ET) following Dec 16 ~4.90% probe",
+          "zh": "12/23 08:30 ET BEA 核心 PCE 與 GDP 終值（12/16 現貨已探 4.90%）"
+        },
+        "thesisTag": "Fact",
+        "thesis": {
+          "en": "FRED DGS10 closed at 4.84% (12/15) with 10Y real yield at 2.77%; rates remain the primary valuation governor for US equities.",
+          "zh": "FRED DGS10 12/15 收 4.84%、10Y 實質利率 2.77%，長端殖利率仍是壓制美股估值的核心錨點。"
+        },
+        "action": {
+          "en": "Keep duration light; only add growth beta if 10Y breaks decisively back below 4.70%.",
+          "zh": "維持低久期防禦，僅於 10Y 明確回落至 4.70% 下方時才考慮回補成長股 Beta。"
+        }
+      },
+      {
+        "symbol": "HY OAS",
+        "name": {
+          "en": "US High-Yield Credit Spread",
+          "zh": "美國高收益債信用利差"
+        },
+        "sector": {
+          "en": "Credit Risk",
+          "zh": "信用風險"
+        },
+        "role": {
+          "en": "#2 Priority Watchpoint",
+          "zh": "第 2 優先觀察"
+        },
+        "priceRef": "391 bps (12/15)",
+        "keyLevel": {
+          "en": "Stabilize < 375 / Red > 425 bps",
+          "zh": "止穩 < 375 / 紅燈 > 425 bps"
+        },
+        "catalyst": {
+          "en": "Follow-through from Nscale construction pause & OpenAI/neocloud credit headlines",
+          "zh": "Nscale 停工與 OpenAI／算力雲融資後續信用傳導效應"
+        },
+        "thesisTag": "Fact",
+        "thesis": {
+          "en": "FRED BAMLH0A0HYM2 widened +31 bps in 1W and +40 bps in 2W to 391 bps — breaching both absolute and velocity risk thresholds.",
+          "zh": "FRED 高收益利差單週急擴 31 bps、兩週急擴 40 bps 至 391 bps，已同時觸發絕對水位與變化速率雙警訊。"
+        },
+        "action": {
+          "en": "Treat a push above 425 bps (with BBB OAS >145 bps) as the hard trigger to escalate from Orange to Red de-risking.",
+          "zh": "若突破 425 bps 且 BBB OAS 同步升破 145 bps，立即觸發紅燈減碼紀律。"
+        }
+      },
+      {
+        "symbol": "PCE",
+        "name": {
+          "en": "BEA Core PCE & GDP Release",
+          "zh": "美國核心 PCE 與 GDP 數據"
+        },
+        "sector": {
+          "en": "Inflation Catalyst",
+          "zh": "通膨關鍵催化"
+        },
+        "role": {
+          "en": "#3 Priority Watchpoint",
+          "zh": "第 3 優先觀察"
+        },
+        "priceRef": "3.26% YoY (Oct)",
+        "keyLevel": {
+          "en": "Cool <= 0.20% / Hot >= 0.30% MoM",
+          "zh": "降溫 <= 0.20% / 過熱 >= 0.30% 月增"
+        },
+        "catalyst": {
+          "en": "Wednesday Dec 23, 8:30 AM ET BEA release — final Tier-1 macro print of 2026",
+          "zh": "下週三 12/23 08:30 ET 公布——2026 年最後一項一級總經數據"
+        },
+        "thesisTag": "Scenario",
+        "thesis": {
+          "en": "October Core PCE ran +3.26% YoY (+0.29% MoM, FRED), forcing the Fed's Dec 9 hike; November print will test whether disinflation is resuming.",
+          "zh": "10 月核心 PCE 年增達 3.26%（月增 0.29%，FRED）迫使聯準會升息，11 月數據將檢驗通膨是否重回降溫軌道。"
+        },
+        "action": {
+          "en": "Avoid large directional bets into the Dec 23 release given thin holiday-eve liquidity.",
+          "zh": "在 12/23 數據公布前避免重倉押注單邊方向，防範聖誕前夕薄量劇烈跳空。"
+        }
+      },
+      {
+        "symbol": "MU",
+        "name": {
+          "en": "Micron Technology",
+          "zh": "Micron Technology"
+        },
+        "sector": {
+          "en": "HBM Memory",
+          "zh": "HBM 記憶體"
+        },
+        "role": {
+          "en": "#4 Priority Watchpoint",
+          "zh": "第 4 優先觀察"
+        },
+        "priceRef": "Q1 Guide ~$61.5B",
+        "keyLevel": {
+          "en": "Focus: 2027 HBM Margins & CapEx",
+          "zh": "焦點：2027 HBM 毛利與產能指引"
+        },
+        "catalyst": {
+          "en": "Q1 FY27 earnings reaction (Dec 17 AMC) & Dec 18 post-earnings trading",
+          "zh": "12/17 盤後 Q1 FY27 財報與 12/18 市場定價反應"
+        },
+        "thesisTag": "Scenario",
+        "thesis": {
+          "en": "With 2027 HBM supply sold out, Micron is the next real-time test of whether Broadcom's $125B AI demand surge extends across memory.",
+          "zh": "2027 全年 HBM 產能已售罄，Micron 將驗證 Broadcom 的 AI 強勁需求是否同步延續至高頻寬記憶體端。"
+        },
+        "action": {
+          "en": "Wait for post-earnings price acceptance on Dec 18; strong margin beats support selective silicon exposure.",
+          "zh": "觀察 12/18 財報後資金承接力道，若毛利大幅超預期有助維繫晶片鏈相對強勢。"
+        }
+      },
+      {
+        "symbol": "SPY",
+        "name": {
+          "en": "SPDR S&P 500 ETF",
+          "zh": "標普 500 指數 ETF"
+        },
+        "sector": {
+          "en": "Broad Equities",
+          "zh": "美股大盤"
+        },
+        "role": {
+          "en": "#5 Priority Watchpoint",
+          "zh": "第 5 優先觀察"
+        },
+        "priceRef": "$696.15 (12/16)",
+        "keyLevel": {
+          "en": "Sup $680 / Res 20D $718 · 200D $735",
+          "zh": "支撐 $680 / 壓力 20D $718・200D $735"
+        },
+        "catalyst": {
+          "en": "Friday Dec 18 Quadruple Witching expiration & institutional year-end rebalancing",
+          "zh": "週五 12/18 四巫日結算與機構年底再平衡籌碼變化"
+        },
+        "thesisTag": "Fact",
+        "thesis": {
+          "en": "SPY fell -3.95% WoW into >10% correction (-10.65% off 52W high $779.09) and sits -5.35% below its 200D MA (Yahoo Finance 12/16).",
+          "zh": "SPY 單週重挫 3.95% 落入 10% 修正區（距 52 週高 -10.65%），且低於 200 日線 5.35%（Yahoo Finance 12/16）。"
+        },
+        "action": {
+          "en": "Keep exposure defensive while SPY trades below 200D MA ($735.48); respect $680 support.",
+          "zh": "在 SPY 未重新站回 200 日線（$735.48）前維持防禦倉位，密切盯緊 $680 支撐。"
+        }
+      },
+      {
+        "symbol": "SMH",
+        "name": {
+          "en": "VanEck Semiconductor ETF",
+          "zh": "半導體 ETF"
+        },
+        "sector": {
+          "en": "AI Silicon & Semis",
+          "zh": "AI 晶片與半導體"
+        },
+        "role": {
+          "en": "#6 Priority Watchpoint",
+          "zh": "第 6 優先觀察"
+        },
+        "priceRef": "$432.29 (12/16)",
+        "keyLevel": {
+          "en": "Pivot 20D $436 / 50D $494 / Sup $400",
+          "zh": "關鍵 20D $436 / 50D $494 / 支撐 $400"
+        },
+        "catalyst": {
+          "en": "Post-AVGO stabilization vs. US chip export-control headlines & MU reaction",
+          "zh": "AVGO 財報止穩動能 vs. 美國晶片出口管制消息與 MU 財報反應"
+        },
+        "thesisTag": "Inference",
+        "thesis": {
+          "en": "Down -35.37% from its 52W high ($668.91) and -18.04% below 200D MA, yet outperformed SPY this week (-0.80% vs -3.95%) as SOXX/SOX reclaimed 20D MAs.",
+          "zh": "距 52 週高（$668.91）重挫 35.37%、低於 200 日線 18.04%，但本週表現明顯抗跌於大盤（-0.80% vs -3.95%），SOXX 與費半已先行站回 20 日線。"
+        },
+        "action": {
+          "en": "Watch whether SMH reclaims $436 (20D MA) post-MU; hold only high-margin leaders (AVGO/TSM/NVDA) with strict stops.",
+          "zh": "觀察 MU 財報後 SMH 能否收復 20 日線（$436），持股嚴選高毛利龍頭並設好停損。"
+        }
+      },
+      {
+        "symbol": "VIX",
+        "name": {
+          "en": "CBOE Volatility Index & VVIX",
+          "zh": "波動率指數與 VVIX"
+        },
+        "sector": {
+          "en": "Market Volatility",
+          "zh": "市場波動度"
+        },
+        "role": {
+          "en": "#7 Priority Watchpoint",
+          "zh": "第 7 優先觀察"
+        },
+        "priceRef": "21.88 (12/17)",
+        "keyLevel": {
+          "en": "Calm < 18 / Escalate > 25–30",
+          "zh": "緩和 < 18 / 惡化 > 25–30"
+        },
+        "catalyst": {
+          "en": "Dec 18 Quad Witching gamma roll & Dec 23 PCE event volatility",
+          "zh": "12/18 四巫日 Gamma 換倉與 12/23 PCE 事件波動"
+        },
+        "thesisTag": "Fact",
+        "thesis": {
+          "en": "^VIX (21.88, +15.88% vs 200D MA) and ^VVIX (99.89) show elevated hedging stress without full washout panic (Equity P/C 0.66).",
+          "zh": "^VIX（21.88、高於 200 日線 15.88%）與 ^VVIX（99.89）反映避險成本偏高，但尚未出現恐慌出清（個股 P/C 0.66）。"
+        },
+        "action": {
+          "en": "Do not short volatility; treat a simultaneous VIX >25 + VVIX >115 spike as a Red-Light hedge trigger.",
+          "zh": "切忌逆勢做空波動率；將 VIX >25 並伴隨 VVIX >115 視為啟動紅燈對沖訊號。"
+        }
+      },
+      {
+        "symbol": "DXY",
+        "name": {
+          "en": "US Dollar Index",
+          "zh": "美元指數"
+        },
+        "sector": {
+          "en": "FX & Global Liquidity",
+          "zh": "外匯與全球流動性"
+        },
+        "role": {
+          "en": "#8 Priority Watchpoint",
+          "zh": "第 8 優先觀察"
+        },
+        "priceRef": "106.58 (12/16)",
+        "keyLevel": {
+          "en": "21M High 106.65 / Sup 105.0",
+          "zh": "21 個月高點 106.65 / 支撐 105.0"
+        },
+        "catalyst": {
+          "en": "Overbought RSI (~74) vs. hawkish Fed rate differentials & Dec 23 PCE",
+          "zh": "短線超買（RSI ~74）對決鷹派美債利差與 12/23 PCE"
+        },
+        "thesisTag": "Inference",
+        "thesis": {
+          "en": "DXY hit a 21-month high (106.65 on 12/16, Investing.com), tightening global dollar liquidity and creating FX earnings headwinds for multinational US mega-caps.",
+          "zh": "DXY 於 12/16 創 21 個月新高 106.65（Investing.com），直接收緊全球美元流動性並對跨國科技巨頭帶來匯兌獲利逆風。"
+        },
+        "action": {
+          "en": "Monitor for a pullback below 105.0 as an early sign that global liquidity pressure is easing.",
+          "zh": "觀察 DXY 能否回落至 105.0 下方，作為全球美元流動性壓力緩解的領先指標。"
+        }
+      }
+    ]
+  }
+}

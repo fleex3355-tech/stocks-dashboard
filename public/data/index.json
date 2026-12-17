@@ -1,0 +1,53 @@
+{
+  "latest": "2026-12-17",
+  "reports": [
+    {
+      "date": "2026-12-17",
+      "weekLabel": {
+        "en": "2026 W51 | Dec 11 – Dec 17",
+        "zh": "2026 W51｜12/11 – 12/17"
+      },
+      "edition": "Vol. 49",
+      "file": "/data/latest_report.json",
+      "regime": "Risk Off",
+      "riskLight": "orange",
+      "bubbleScore": 76,
+      "headline": {
+        "en": "Hawkish Fed Hike, HY OAS at 391 bps & Neocloud Financing Stress Push Equities Into Risk Off",
+        "zh": "聯準會鷹派升息、高收益利差衝上 391 bps 與算力雲融資受阻，美股轉入 Risk Off 警戒"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "weekLabel": {
+        "en": "2026 W49 | Dec 01 – Dec 07",
+        "zh": "2026 W49｜12/01 – 12/07"
+      },
+      "edition": "Vol. 47",
+      "file": "/data/reports/2026-12-07.json",
+      "regime": "Risk On",
+      "riskLight": "yellow",
+      "bubbleScore": 62,
+      "headline": {
+        "en": "Soft-Landing Payrolls Fuel Risk-On Pricing; AI Power & Optical Networking Lead",
+        "zh": "非農溫和降溫推升軟著陸定價，AI 電力與光通訊領漲"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "weekLabel": {
+        "en": "2026 W48 | Nov 24 – Nov 30",
+        "zh": "2026 W48｜11/24 – 11/30"
+      },
+      "edition": "Vol. 46",
+      "file": "/data/reports/2026-11-30.json",
+      "regime": "Neutral",
+      "riskLight": "green",
+      "bubbleScore": 54,
+      "headline": {
+        "en": "Light-Volume Thanksgiving Consolidation as Enterprise AI Software Renewals Beat",
+        "zh": "感恩節量縮盤整，企業 AI 軟體續約數據優於預期"
+      }
+    }
+  ]
+}
